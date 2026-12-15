@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trang chủ · phunnn</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&amp;family=Mali:wght@400;600&amp;family=Nunito:wght@400;600;700&amp;family=Pacifico&amp;family=Quicksand:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+html,body{height:100%;margin:0}
+x-dc{display:block;height:100%}
+*{box-sizing:border-box}
+body{font-family:'Nunito',system-ui,sans-serif;font-size:15px}
+button,input,select,textarea{font-family:inherit;color:inherit}
+button{cursor:pointer}
+.card{background:var(--card);border:1.5px solid var(--bd);border-radius:var(--r);box-shadow:0 2px 0 var(--bd)}
+.btn{min-height:46px;padding:0 20px;border:0;border-radius:var(--r);background:var(--acc);color:#fff;font:700 15px 'Quicksand',sans-serif;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.btn:disabled{opacity:.45;cursor:default}
+.ghost,.chip{min-height:44px;padding:0 16px;border:1.5px solid var(--bd);border-radius:var(--r);background:var(--card);color:var(--acc2);font:700 14px 'Quicksand',sans-serif}
+.fld{width:100%;min-height:46px;border:1.5px solid var(--bd);border-radius:8px;background:var(--card);padding:0 12px;font-size:15px}
+.lb{font:700 12px 'Quicksand',sans-serif;letter-spacing:.05em;color:var(--acc2);margin-bottom:6px;text-transform:uppercase}
+.h1{font:700 34px 'Baloo 2',cursive;margin:0;line-height:1.2}
+.sub{font-size:14px;opacity:.85;margin:0;line-height:1.6}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.msg{font-size:14px;line-height:1.6;background:var(--soft);border:1.5px dashed var(--bd);border-radius:var(--r);padding:10px 12px}
+.logo{width:40px;height:40px;border-radius:8px;background:var(--acc);color:#fff;display:inline-flex;align-items:center;justify-content:center;font:700 22px 'Baloo 2'}
+@media(max-width:640px){.h1{font-size:28px}}
+.tb{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 20px;background:var(--head);position:relative}
+.tt{font:700 20px 'Baloo 2',cursive;color:var(--acc2)}
+.acct{width:44px;height:44px;border-radius:8px;border:1.5px solid var(--bd);background:var(--card);color:var(--acc2);display:inline-flex;align-items:center;justify-content:center}
+.menu{position:absolute;right:20px;top:58px;z-index:5;padding:12px;display:flex;flex-direction:column;gap:8px;min-width:210px}
+.wrap{max-width:900px;margin:0 auto;padding:32px 20px 40px;display:flex;flex-direction:column;gap:20px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.tile{display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:18px;min-height:156px;padding:20px 12px;background:var(--soft);border:1.5px solid var(--bd);border-radius:10px;text-decoration:none}
+.tile:hover{border-color:var(--acc)}
+.nm{font:700 17px 'Quicksand',sans-serif;text-align:center;color:var(--acc2)}
+@media(max-width:640px){.tb{padding:8px 12px}.menu{right:12px}.wrap{padding:20px 12px 28px}.tiles{grid-template-columns:1fr 1fr;gap:12px}.tile{min-height:142px;flex-direction:column;gap:8px;padding:12px 8px}.tile svg{width:52px;height:52px}.nm{font-size:14px}}
+</style>
+</helmet>
+<div style="{{root}}">
+<div class="tb"><div class="row" style="flex-wrap:nowrap"><sc-if hint-placeholder-val="{{ false }}" value="{{avatarImage}}"><img class="logo" src="{{avatar}}" alt="Avatar" style="object-fit:cover"></sc-if><sc-if hint-placeholder-val="{{ false }}" value="{{!avatarImage}}"><span class="logo">{{avatar}}</span></sc-if><span style="font:400 22px 'Pacifico',cursive;color:var(--acc2);margin-left:8px">phunnn</span></div>
+<div class="row" style="flex-wrap:nowrap;gap:8px"><a class="acct" href="Setup.dc.html" aria-label="Thiết lập"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg></a><button class="acct" onClick="{{toggleMenu}}" aria-label="Tài khoản"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 4-6 8-6s8 2 8 6"></path></svg></button></div>
+<sc-if hint-placeholder-val="{{ false }}" value="{{menu}}"><div class="card menu"><div class="sub"><b>{{nick}}</b></div><div class="sub">{{email}}</div><button class="btn" onClick="{{logout}}">Đăng xuất</button></div></sc-if></div>
+<div class="wrap"><sc-if hint-placeholder-val="{{ false }}" value="{{setupNeeded}}"><a class="btn" href="Setup.dc.html" style="align-self:flex-start">Thiết lập ban đầu</a></sc-if><div><h1 class="h1">Chào, {{nick}}</h1><p class="sub">Chọn bảng bạn muốn vào.</p></div>
+<div class="tiles">
+<a class="tile" href="Main.dc.html"><svg viewBox="0 0 64 64" width="72" height="72" fill="none" stroke="var(--acc2)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="12" width="48" height="44" rx="6" fill="var(--head)"></rect><path d="M8 26h48M20 6v12M44 6v12"></path><g fill="var(--acc)" stroke="none"><rect x="16" y="33" width="8" height="7" rx="1.5"></rect><rect x="28" y="33" width="8" height="7" rx="1.5"></rect><rect x="40" y="33" width="8" height="7" rx="1.5"></rect><rect x="16" y="44" width="8" height="7" rx="1.5"></rect><rect x="28" y="44" width="8" height="7" rx="1.5"></rect></g></svg><span class="nm">TKB</span></a>
+<a class="tile" style="background:var(--p3)" href="Deadline.dc.html"><svg viewBox="0 0 64 64" width="72" height="72" fill="none" stroke="var(--acc2)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="36" r="20" fill="var(--head)"></circle><path d="M32 24v12l9 5M10 16l9-8M54 16l-9-8M20 54l-5 6M44 54l5 6"></path><circle cx="32" cy="36" r="2.5" fill="var(--acc)" stroke="none"></circle></svg><span class="nm">Deadline</span></a>
+<a class="tile" style="background:var(--p4)" href="Vocab.dc.html"><svg viewBox="0 0 64 64" width="72" height="72" fill="none" stroke="var(--acc2)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="12" y="6" width="40" height="52" rx="5" fill="var(--head)"></rect><text x="32" y="30" text-anchor="middle" font-size="14" font-weight="700" fill="var(--acc)" stroke="none" font-family="Baloo 2, sans-serif">ABC</text><path d="M20 40h24M20 47h16"></path></svg><span class="nm">Từ Vựng</span></a>
+<a class="tile" style="background:var(--p5)" href="Nikki.dc.html"><svg viewBox="0 0 64 64" width="72" height="72" fill="none" stroke="var(--acc2)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 18a6 6 0 1 1 6 6c-4 1-6 3-6 7v2M32 33L6 50a4 4 0 0 0 2 8h48a4 4 0 0 0 2-8z" fill="var(--head)"></path><circle cx="32" cy="12" r="3" fill="var(--acc)" stroke="none"></circle></svg><span class="nm">NSTT</span></a>
+</div></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":720}}'>
+const SKEY='tt-store';
+const ST=()=>{try{return JSON.parse(localStorage.getItem(SKEY)||'{}')||{};}catch(e){return {};}};
+const SETK=(k,v)=>{try{const o=ST();o[k]=v;localStorage.setItem(SKEY,JSON.stringify(o));}catch(e){}};
+const nkAcc=()=>ST().nk||{vn:['Acc chính','Acc phụ'],cn:['Acc chính','Acc phụ']};
+const me=()=>ST().me||{nick:'miuu',email:'hoc.sinh@gmail.com'};
+const hook=c=>{try{window.addEventListener('storage',e=>{if(e.key===SKEY)c.setState({_t:Date.now()});});}catch(x){}return 1;};
+const MODE=()=>ST().mode||'light';
+const saveMode=m=>SETK('mode',m);
+const isDark=()=>{const m=MODE();if(m==='dark')return true;if(m==='auto'){const h=new Date().getHours();return h>=19&&h<24;}return false;};
+const PL={bg:'#FFF9FB',soft:'#FFDEE7',head:'#FADADD',bd:'#FFE0D7',acc:'#FFBFB8',acc2:'#85536A',ink:'#493943',sel:'#E6E5FF',p3:'#CFEDFF',p4:'#D7F0D5',p5:'#FBE4C8',card:'#FFFFFF',good:'#39734D',bad:'#B34B60',btnText:'#493943'};
+const PD={bg:'#29252C',soft:'#35303A',head:'#403743',bd:'#574A59',acc:'#D69AB2',acc2:'#E8C6D5',ink:'#F4EDF2',sel:'#3A3544',p3:'#333B49',p4:'#303E37',p5:'#494035',card:'#312C34',good:'#9BD4AC',bad:'#F1A0B0',btnText:'#29252C'};
+const PALETTE=['#FFDEE7', '#FFE0D7', '#FADADD', '#FFE1CF', '#FBE4C8', '#D7F0D5', '#C7F0FB', '#C6F2F3', '#CFEDFF', '#D8EAFF', '#E6E5FF', '#EFE1FF', '#F8DEF9', '#FFBFB8', '#EDDACA'];
+const tv=()=>{const d=isDark(),P=d?PD:PL;return Object.keys(P).map(k=>'--'+k+':'+P[k]).join(';')+';--r:8px;color-scheme:'+(d?'dark':'light')+';background:var(--bg);color:var(--ink);height:100%;overflow-y:auto;';};
+const on=c=>c?'background:var(--acc);color:#fff;border-color:var(--acc);':'';
+const pd=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d);};
+const add=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const fm=d=>String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0')+'/'+d.getFullYear();
+const NOW0=(()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate());})();
+const TD=iso(NOW0);
+const RD=n=>iso(add(NOW0,n));
+const KCMAX=1000000;
+class Component extends DCLogic{
+_h=hook(this);
+state={menu:false};
+renderVals(){const d=ST();return {root:tv(),nick:me().nick,email:me().email,avatar:d.avatar||'🐰',avatarImage:String(d.avatar||'').startsWith('data:image/'),setupNeeded:!d.setupComplete,menu:this.state.menu,toggleMenu:()=>this.setState({menu:!this.state.menu}),logout:()=>{SETK('session',false);window.location.href='Account.dc.html';}};}
+}
+</script>
+</body>
+</html>

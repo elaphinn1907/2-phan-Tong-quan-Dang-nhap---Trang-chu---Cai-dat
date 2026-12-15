@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cài đặt · phunnn</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&amp;family=Mali:wght@400;600&amp;family=Nunito:wght@400;600;700&amp;family=Pacifico&amp;family=Quicksand:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+html,body{height:100%;margin:0}
+x-dc{display:block;height:100%}
+*{box-sizing:border-box}
+body{font-family:'Nunito',system-ui,sans-serif;font-size:15px}
+button,input,select,textarea{font-family:inherit;color:inherit}
+button{cursor:pointer}
+.card{background:var(--card);border:1.5px solid var(--bd);border-radius:var(--r);box-shadow:0 2px 0 var(--bd)}
+.btn{min-height:46px;padding:0 20px;border:0;border-radius:var(--r);background:var(--acc);color:#fff;font:700 15px 'Quicksand',sans-serif;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.btn:disabled{opacity:.45;cursor:default}
+.ghost,.chip{min-height:44px;padding:0 16px;border:1.5px solid var(--bd);border-radius:var(--r);background:var(--card);color:var(--acc2);font:700 14px 'Quicksand',sans-serif}
+.fld{width:100%;min-height:46px;border:1.5px solid var(--bd);border-radius:8px;background:var(--card);padding:0 12px;font-size:15px}
+.lb{font:700 12px 'Quicksand',sans-serif;letter-spacing:.05em;color:var(--acc2);margin-bottom:6px;text-transform:uppercase}
+.h1{font:700 34px 'Baloo 2',cursive;margin:0;line-height:1.2}
+.sub{font-size:14px;opacity:.85;margin:0;line-height:1.6}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.msg{font-size:14px;line-height:1.6;background:var(--soft);border:1.5px dashed var(--bd);border-radius:var(--r);padding:10px 12px}
+.logo{width:40px;height:40px;border-radius:8px;background:var(--acc);color:#fff;display:inline-flex;align-items:center;justify-content:center;font:700 22px 'Baloo 2'}
+@media(max-width:640px){.h1{font-size:28px}}
+.tb{display:flex;align-items:center;gap:10px;padding:10px 20px;background:var(--head)}
+.back{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:8px;background:var(--card);color:var(--acc2);border:1.5px solid var(--bd);font:700 14px 'Quicksand',sans-serif;text-decoration:none}
+.tt{font:700 22px 'Baloo 2',cursive;color:var(--acc2);margin-left:8px}
+.wrap{max-width:760px;margin:0 auto;padding:24px 20px 40px;display:flex;flex-direction:column;gap:14px}
+.pad{padding:16px}.stack{display:flex;flex-direction:column;gap:12px}
+.h2{font:700 20px 'Baloo 2',cursive}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:2px;vertical-align:-2px;border:1px solid rgba(0,0,0,.12)}
+.sg{display:grid;grid-template-columns:minmax(0,1fr) 200px 64px 44px;gap:8px;align-items:center;padding:6px 14px}
+.sg.hd{background:var(--head);color:var(--acc2);font:700 16px 'Quicksand',sans-serif;padding:12px 14px}
+.cc{display:flex;gap:8px;align-items:center}
+.cc input{width:44px;height:44px;border:1.5px solid var(--bd);border-radius:6px;padding:2px;background:var(--card);flex:none}
+.hex{color:#4A3340;flex:1;text-align:center;font-size:13px;padding:11px 4px;border:1.5px solid var(--bd);border-radius:6px}
+.x{width:44px;height:44px;flex:none;border:0;border-radius:6px;background:var(--soft);color:var(--acc2);font-size:20px}
+.x:disabled{opacity:.35}
+@media(max-width:640px){.tb{padding:8px 12px}.wrap{padding:14px 12px 28px}.sg{grid-template-columns:minmax(0,1fr) 108px 40px 40px;gap:6px;padding:6px 10px}.cc{gap:4px}.cc input{width:36px;height:44px}.hex{font-size:11px;padding:12px 2px}.x{width:40px}}
+</style>
+</helmet>
+<div style="{{root}}">
+<div class="tb"><a class="back" href="Home.dc.html">‹ Trang chủ</a><span class="tt">Cài đặt</span><span style="flex:1"></span><a class="acct" href="Setup.dc.html" aria-label="Cài đặt" title="Cài đặt">⚙</a><a class="acct" href="Account.dc.html" aria-label="Tài khoản và đăng xuất" title="Tài khoản">♙</a></div>
+<div class="wrap">
+<div class="row"><sc-for hint-placeholder-count="3" list="{{tabs}}" as="t"><button class="chip" style="{{t.style}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for></div>
+
+<sc-if hint-placeholder-val="{{ false }}" value="{{show.subj}}">
+<h1 class="h1">Thiết lập môn học</h1>
+<p class="sub">Nhập các môn/mục bạn hay dùng và chọn màu yêu thích. Mỗi môn có một Google Calendar riêng với đúng màu này.</p>
+<div class="card pad row" style="justify-content:space-between"><div><b>Tuần bắt đầu từ</b><div class="sub">Dùng cho ô Timeline trong bảng TKB</div></div><div class="row"><sc-for hint-placeholder-count="3" list="{{weeks}}" as="w"><button class="chip" style="{{w.style}}" onClick="{{w.pick}}">{{w.label}}</button></sc-for></div></div>
+<div class="card" style="overflow:hidden">
+<div class="sg hd"><span>Môn / mục</span><span>Màu</span><span>Ưa thích</span><span></span></div>
+<sc-for hint-placeholder-count="3" list="{{rows}}" as="r"><div class="sg"><input class="fld" type="text" value="{{r.name}}" onChange="{{r.setName}}" aria-label="Tên môn"><div class="cc"><input type="color" value="{{r.hex}}" onChange="{{r.setHex}}" aria-label="Chọn màu"><span class="hex" style="background:{{r.hex}}">{{r.hex}}</span></div><button class="chip" style="min-width:42px;padding:0" onClick="{{r.toggleFav}}" aria-label="Đánh dấu yêu thích">{{r.favLabel}}</button><button class="x" onClick="{{r.remove}}" aria-label="Xóa dòng">×</button></div></sc-for>
+<div style="padding:8px 14px 14px"><button class="ghost" style="width:100%" onClick="{{add}}">+ Thêm môn / mục</button></div></div>
+<div class="sub">{{count}} môn/mục sẽ được tạo Calendar.</div>
+</sc-if>
+
+<sc-if hint-placeholder-val="{{ false }}" value="{{show.nikki}}">
+<h1 class="h1">Thiết lập Nikki</h1>
+<p class="sub">Mỗi server có thể có nhiều tài khoản game. Tủ đồ, KC, bộ phối và ải tùy chỉnh được lưu riêng theo từng tài khoản.</p>
+<sc-for hint-placeholder-count="3" list="{{servers}}" as="sv"><div class="card pad stack"><div class="h2">Server {{sv.name}}</div>
+<sc-for hint-placeholder-count="3" list="{{sv.accs}}" as="a"><div class="row" style="flex-wrap:nowrap"><input class="fld" type="text" value="{{a.n}}" onChange="{{a.rename}}" aria-label="Tên tài khoản game"><button class="x" disabled="{{a.last}}" onClick="{{a.remove}}" aria-label="Xóa tài khoản">×</button></div></sc-for>
+<button class="ghost" onClick="{{sv.add}}">+ Thêm tài khoản game</button></div></sc-for>
+</sc-if>
+
+
+<sc-if hint-placeholder-val="{{ false }}" value="{{show.acct}}">
+<h1 class="h1">Tài khoản</h1>
+<div class="card pad stack"><div class="lb">Avatar</div><div class="row"><sc-if hint-placeholder-val="{{ false }}" value="{{avatarImage}}"><img class="av" src="{{avatar}}" alt="Avatar đã tải lên" style="object-fit:cover"></sc-if><sc-if hint-placeholder-val="{{ false }}" value="{{!avatarImage}}"><span class="av">{{avatar}}</span></sc-if><button class="ghost" onClick="{{randomAvatar}}">Đổi ngẫu nhiên</button><label class="ghost" style="display:inline-flex;align-items:center">Tải ảnh<input type="file" accept="image/png,image/jpeg,image/webp,image/gif" onChange="{{uploadAvatar}}" style="display:none"></label></div><div class="sub">Hiện tại có thể chọn avatar động vật mini có sẵn.</div></div>
+<div class="card pad stack"><div class="lb">Gmail đăng nhập</div><div class="row"><input class="fld" type="email" value="{{email}}" onChange="{{setEmailEdit}}" aria-label="Gmail"><button class="ghost" onClick="{{saveEmail}}">Lưu Gmail</button></div><sc-if hint-placeholder-val="{{ false }}" value="{{emailMsg}}"><div class="msg">{{emailMsg}}</div></sc-if><div class="lb">Nickname (3–20 ký tự: a–z, 0–9, gạch dưới)</div>
+<div class="row" style="flex-wrap:nowrap"><input class="fld" type="text" value="{{nick}}" onChange="{{setNick}}" aria-label="Nickname"><button class="btn" onClick="{{saveNick}}">Lưu</button></div>
+<sc-if hint-placeholder-val="{{ false }}" value="{{nickMsg}}"><div class="msg">{{nickMsg}}</div></sc-if>
+<button class="ghost" onClick="{{logout}}">Đăng xuất</button></div>
+</sc-if>
+<sc-if hint-placeholder-val="{{ false }}" value="{{show.theme}}">
+<h1 class="h1">Giao diện</h1><p class="sub">Áp dụng cho toàn bộ hệ thống: TKB, Deadline, Từ Vựng và NSTT.</p>
+<div class="card pad stack"><div class="lb">Chế độ</div><div class="row"><sc-for hint-placeholder-count="3" list="{{modes}}" as="t"><button class="chip" style="{{t.style}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for></div><div class="sub">Tự động: giao diện tối từ 19:00 đến 23:59.</div></div>
+</sc-if>
+<div class="row" style="justify-content:flex-end"><button class="btn" onClick="{{saveInitial}}">Lưu và về trang chủ</button></div>
+</div></div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":900}}'>
+const SKEY='tt-store';
+const ST=()=>{try{return JSON.parse(localStorage.getItem(SKEY)||'{}')||{};}catch(e){return {};}};
+const SETK=(k,v)=>{try{const o=ST();o[k]=v;localStorage.setItem(SKEY,JSON.stringify(o));}catch(e){}};
+const nkAcc=()=>ST().nk||{vn:['Acc chính','Acc phụ'],cn:['Acc chính','Acc phụ']};
+const me=()=>ST().me||{nick:'miuu',email:'hoc.sinh@gmail.com'};
+const hook=c=>{try{window.addEventListener('storage',e=>{if(e.key===SKEY)c.setState({_t:Date.now()});});}catch(x){}return 1;};
+const MODE=()=>ST().mode||'light';
+const saveMode=m=>SETK('mode',m);
+const isDark=()=>{const m=MODE();if(m==='dark')return true;if(m==='auto'){const h=new Date().getHours();return h>=19&&h<24;}return false;};
+const PL={bg:'#FFF9FB',soft:'#FFDEE7',head:'#FADADD',bd:'#FFE0D7',acc:'#FFBFB8',acc2:'#85536A',ink:'#493943',sel:'#E6E5FF',p3:'#CFEDFF',p4:'#D7F0D5',p5:'#FBE4C8',card:'#FFFFFF',good:'#39734D',bad:'#B34B60',btnText:'#493943'};
+const PD={bg:'#29252C',soft:'#35303A',head:'#403743',bd:'#574A59',acc:'#D69AB2',acc2:'#E8C6D5',ink:'#F4EDF2',sel:'#3A3544',p3:'#333B49',p4:'#303E37',p5:'#494035',card:'#312C34',good:'#9BD4AC',bad:'#F1A0B0',btnText:'#29252C'};
+const PALETTE=['#FFDEE7', '#FFE0D7', '#FADADD', '#FFE1CF', '#FBE4C8', '#D7F0D5', '#C7F0FB', '#C6F2F3', '#CFEDFF', '#D8EAFF', '#E6E5FF', '#EFE1FF', '#F8DEF9', '#FFBFB8', '#EDDACA'];
+const tv=()=>{const d=isDark(),P=d?PD:PL;return Object.keys(P).map(k=>'--'+k+':'+P[k]).join(';')+';--r:8px;color-scheme:'+(d?'dark':'light')+';background:var(--bg);color:var(--ink);height:100%;overflow-y:auto;';};
+const on=c=>c?'background:var(--acc);color:#fff;border-color:var(--acc);':'';
+const pd=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d);};
+const add=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const fm=d=>String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0')+'/'+d.getFullYear();
+const NOW0=(()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate());})();
+const TD=iso(NOW0);
+const RD=n=>iso(add(NOW0,n));
+const KCMAX=1000000;
+const INIT=[['Khác','#FFDEE7'],['Gia đình','#FFE0D7'],['Sinh nhật','#FADADD'],['Trường','#FFE1CF'],['Toán','#FBE4C8'],['Văn','#D7F0D5'],['Vật Lý','#C7F0FB'],['Tiếng Anh','#C6F2F3'],['Ielts','#CFEDFF'],['Công nghệ','#D8EAFF'],['Sử','#E6E5FF'],['KTPL','#EFE1FF'],['GDQP','#F8DEF9'],['Tin học','#FFBFB8'],['HN','#EDDACA'],['Thể dục','#FFDEE7'],['GDDP','#FFE0D7'],['Deadline','#FADADD'],['Vocab Review','#FFE1CF']];
+class Component extends DCLogic{
+_h=hook(this);
+state={nickEdit:null,nickMsg:'',emailEdit:null,emailMsg:'',tab:0,rows:(ST().categories||INIT.map(([name,hex],i)=>({id:i,name,hex,fav:false}))).map((r,i)=>({...r,id:r.id??i})),next:100,week:ST().weekStart||'T2',avatar:ST().avatar||'🐰'};
+upd(id,p){const rows=this.state.rows.map(r=>r.id===id?{...r,...p}:r);this.setState({rows});SETK('categories',rows);}
+renderVals(){const s=this.state,nk=nkAcc(),mm=me();
+const saveNk=o=>{SETK('nk',o);this.setState({_t:Date.now()});};
+return {root:tv(),email:s.emailEdit===null?mm.email:s.emailEdit,emailMsg:s.emailMsg||'',nick:s.nickEdit===null?mm.nick:s.nickEdit,avatar:s.avatar,avatarImage:String(s.avatar).startsWith('data:image/'),nickMsg:s.nickMsg,show:{subj:s.tab===0,nikki:s.tab===1,acct:s.tab===2,theme:s.tab===3},count:s.rows.length,avatar:s.avatar,avatarImage:String(s.avatar).startsWith('data:image/'),uploadAvatar:e=>{const f=e.target.files&&e.target.files[0];if(!f)return;if(!/^image\/(png|jpeg|webp|gif)$/.test(f.type)||f.size>1500000){this.setState({nickMsg:'Ảnh phải là PNG/JPG/WEBP/GIF và không quá 1,5 MB.'});return;}const rd=new FileReader();rd.onload=()=>{const v=String(rd.result||'');this.setState({avatar:v});SETK('avatar',v);};rd.readAsDataURL(f);},saveEmail:()=>{const em=String(s.emailEdit===null?mm.email:s.emailEdit).trim().toLowerCase();if(!/^[a-z0-9._%+-]+@gmail\.com$/.test(em)){this.setState({emailMsg:'Vui lòng nhập địa chỉ Gmail hợp lệ.'});return;}const us=ST().users||{};if(us[em]&&em!==mm.email){this.setState({emailMsg:'Gmail này đã được sử dụng.'});return;}const users={...us};delete users[mm.email];users[em]=mm.nick;SETK('users',users);SETK('me',{...mm,email:em});this.setState({emailEdit:em,emailMsg:'Đã cập nhật Gmail.'});},randomAvatar:()=>{const a=['🐰','🐱','🐶','🐻','🐼','🦊','🐹','🐣','🐸','🦦'];const v=a[Math.floor(Math.random()*a.length)];this.setState({avatar:v});SETK('avatar',v);},saveInitial:()=>{SETK('setupComplete',true);window.location.href='Home.dc.html';},logout:()=>{SETK('session',false);window.location.href='Account.dc.html';},
+tabs:['Môn học','Nikki','Tài khoản','Giao diện'].map((l,i)=>({label:l,style:on(s.tab===i),pick:()=>this.setState({tab:i})})),
+weeks:[['T2','Thứ 2'],['CN','Chủ nhật']].map(([k,l])=>({label:l,style:on(s.week===k),pick:()=>{this.setState({week:k});SETK('weekStart',k);}})),
+rows:s.rows.map(r=>({...r,setName:e=>this.upd(r.id,{name:e.target.value}),setHex:e=>this.upd(r.id,{hex:e.target.value}),remove:()=>{const rows=s.rows.filter(x=>x.id!==r.id);this.setState({rows});SETK('categories',rows);},favLabel:r.fav?'♥':'♡',toggleFav:()=>this.upd(r.id,{fav:!r.fav})})),
+add:()=>{const rows=[...s.rows,{id:s.next,name:'',hex:'#FFDEE7',fav:false}];this.setState({rows,next:s.next+1});SETK('categories',rows);},
+servers:[['vn','Việt Nam'],['cn','Trung Quốc']].map(([k,l])=>{const list=nk[k]||[];return {name:l,add:()=>saveNk({...nk,[k]:[...list,'Acc '+(list.length+1)]}),
+accs:list.map((n,i)=>({n,last:list.length<2,rename:e=>{const a=[...list];a[i]=e.target.value;saveNk({...nk,[k]:a});},remove:()=>saveNk({...nk,[k]:list.filter((_,j)=>j!==i)})}))};}),
+modes:[['light','Sáng'],['dark','Tối'],['auto','Tự động']].map(([k,l])=>({label:l,style:on(MODE()===k),pick:()=>{saveMode(k);this.setState({_t:Date.now()});}})),
+setNick:e=>this.setState({nickEdit:e.target.value.toLowerCase(),nickMsg:''}),setEmailEdit:e=>this.setState({emailEdit:e.target.value,emailMsg:''}),
+saveNick:()=>{const n=s.nickEdit===null?mm.nick:s.nickEdit;if(!/^[a-z0-9_]{3,20}$/.test(n)){this.setState({nickMsg:'Nickname không hợp lệ. Chỉ dùng a–z, 0–9, dấu gạch dưới và dài 3–20 ký tự.'});return;}const us=ST().users||{};if(Object.keys(us).some(k=>String(us[k]).toLowerCase()===n.toLowerCase()&&k!==mm.email)){this.setState({nickMsg:'Nickname này đã có người dùng.'});return;}SETK('users',{...us,[mm.email]:n});SETK('me',{email:mm.email,nick:n});this.setState({nickEdit:n,nickMsg:'Đã đổi nickname thành "'+n+'".'});}};}
+}
+
+</script>
+</body>
+</html>

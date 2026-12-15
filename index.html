@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đăng nhập · phunnn</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&amp;family=Mali:wght@400;600&amp;family=Nunito:wght@400;600;700&amp;family=Pacifico&amp;family=Quicksand:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+html,body{height:100%;margin:0}
+x-dc{display:block;height:100%}
+*{box-sizing:border-box}
+body{font-family:'Nunito',system-ui,sans-serif;font-size:15px}
+button,input,select,textarea{font-family:inherit;color:inherit}
+button{cursor:pointer}
+.card{background:var(--card);border:1.5px solid var(--bd);border-radius:var(--r);box-shadow:0 2px 0 var(--bd)}
+.btn{min-height:46px;padding:0 20px;border:0;border-radius:var(--r);background:var(--acc);color:#fff;font:700 15px 'Quicksand',sans-serif;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.btn:disabled{opacity:.45;cursor:default}
+.ghost,.chip{min-height:44px;padding:0 16px;border:1.5px solid var(--bd);border-radius:var(--r);background:var(--card);color:var(--acc2);font:700 14px 'Quicksand',sans-serif}
+.fld{width:100%;min-height:46px;border:1.5px solid var(--bd);border-radius:8px;background:var(--card);padding:0 12px;font-size:15px}
+.lb{font:700 12px 'Quicksand',sans-serif;letter-spacing:.05em;color:var(--acc2);margin-bottom:6px;text-transform:uppercase}
+.h1{font:700 34px 'Baloo 2',cursive;margin:0;line-height:1.2}
+.sub{font-size:14px;opacity:.85;margin:0;line-height:1.6}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.msg{font-size:14px;line-height:1.6;background:var(--soft);border:1.5px dashed var(--bd);border-radius:var(--r);padding:10px 12px}
+.logo{width:40px;height:40px;border-radius:8px;background:var(--acc);color:#fff;display:inline-flex;align-items:center;justify-content:center;font:700 22px 'Baloo 2'}
+@media(max-width:640px){.h1{font-size:28px}}
+.wrap{padding:32px 16px;display:flex;justify-content:center}
+.box{width:100%;max-width:460px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.av{width:64px;height:64px;border-radius:8px;background:var(--head);color:var(--acc2);display:flex;align-items:center;justify-content:center;font:700 30px 'Baloo 2'}
+@media(max-width:640px){.wrap{padding:16px 12px}.box{padding:16px}}
+</style>
+</helmet>
+<div style="{{root}}"><div class="wrap"><div class="card box">
+<div class="row" style="justify-content:space-between"><span class="logo">🐾</span><span style="font:400 22px 'Pacifico',cursive;color:var(--acc2)">phunnn</span></div>
+<sc-if hint-placeholder-val="{{ false }}" value="{{isStart}}"><h1 class="h1">Chào mừng</h1>
+<p class="sub">Đăng nhập bằng Gmail. Lần đầu bạn chỉ cần đặt một nickname, những lần sau vào thẳng giao diện chính.</p>
+<sc-if hint-placeholder-val="{{ false }}" value="{{msg}}"><div class="msg">{{msg}}</div></sc-if>
+<button class="btn" onClick="{{toPick}}">Tiếp tục với Google</button></sc-if>
+<sc-if hint-placeholder-val="{{ false }}" value="{{isPick}}"><h1 class="h1">Chọn tài khoản Google</h1>
+<p class="sub">Bản mẫu: bạn nhập Gmail để thử. Web thật sẽ mở hộp thoại đăng nhập của Google.</p>
+<div><div class="lb">Gmail</div><input class="fld" type="text" inputmode="email" value="{{email}}" onChange="{{setEmail}}" aria-label="Gmail"></div>
+<sc-if hint-placeholder-val="{{ false }}" value="{{msg}}"><div class="msg">{{msg}}</div></sc-if>
+<button class="btn" onClick="{{checkAcc}}">Tiếp tục</button><button class="ghost" onClick="{{back}}">Quay lại</button></sc-if>
+<sc-if hint-placeholder-val="{{ false }}" value="{{isNew}}"><h1 class="h1">Tạo nickname</h1>
+<p class="sub">Gmail <b>{{email}}</b> chưa đăng nhập lần nào. Chọn nickname để bắt đầu (có thể sửa lại trong Thiết lập).</p>
+<div><div class="lb">Nickname (3–20 ký tự: a–z, 0–9, gạch dưới)</div><input class="fld" type="text" value="{{nick}}" onChange="{{setNick}}" placeholder="vd: miuu" aria-label="Nickname"></div>
+<sc-if hint-placeholder-val="{{ false }}" value="{{msg}}"><div class="msg">{{msg}}</div></sc-if>
+<button class="btn" onClick="{{create}}">Tạo tài khoản</button><button class="ghost" onClick="{{back}}">Quay lại</button></sc-if>
+<sc-if hint-placeholder-val="{{ false }}" value="{{isIn}}"><div class="row" style="gap:14px"><div class="av">{{initial}}</div><div><div style="font:700 22px 'Baloo 2'">{{welcome}}</div><div class="sub">{{email}}</div></div></div>
+<a class="btn" href="{{nextHref}}">{{nextLabel}}</a></sc-if>
+</div></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":720}}'>
+const SKEY='tt-store';
+const ST=()=>{try{return JSON.parse(localStorage.getItem(SKEY)||'{}')||{};}catch(e){return {};}};
+const SETK=(k,v)=>{try{const o=ST();o[k]=v;localStorage.setItem(SKEY,JSON.stringify(o));}catch(e){}};
+const nkAcc=()=>ST().nk||{vn:['Acc chính','Acc phụ'],cn:['Acc chính','Acc phụ']};
+const me=()=>ST().me||{nick:'miuu',email:'hoc.sinh@gmail.com'};
+const hook=c=>{try{window.addEventListener('storage',e=>{if(e.key===SKEY)c.setState({_t:Date.now()});});}catch(x){}return 1;};
+const MODE=()=>ST().mode||'light';
+const saveMode=m=>SETK('mode',m);
+const isDark=()=>{const m=MODE();if(m==='dark')return true;if(m==='auto'){const h=new Date().getHours();return h>=19&&h<24;}return false;};
+const PL={bg:'#FFF9FB',soft:'#FFDEE7',head:'#FADADD',bd:'#FFE0D7',acc:'#FFBFB8',acc2:'#85536A',ink:'#493943',sel:'#E6E5FF',p3:'#CFEDFF',p4:'#D7F0D5',p5:'#FBE4C8',card:'#FFFFFF',good:'#39734D',bad:'#B34B60',btnText:'#493943'};
+const PD={bg:'#29252C',soft:'#35303A',head:'#403743',bd:'#574A59',acc:'#D69AB2',acc2:'#E8C6D5',ink:'#F4EDF2',sel:'#3A3544',p3:'#333B49',p4:'#303E37',p5:'#494035',card:'#312C34',good:'#9BD4AC',bad:'#F1A0B0',btnText:'#29252C'};
+const PALETTE=['#FFDEE7', '#FFE0D7', '#FADADD', '#FFE1CF', '#FBE4C8', '#D7F0D5', '#C7F0FB', '#C6F2F3', '#CFEDFF', '#D8EAFF', '#E6E5FF', '#EFE1FF', '#F8DEF9', '#FFBFB8', '#EDDACA'];
+const tv=()=>{const d=isDark(),P=d?PD:PL;return Object.keys(P).map(k=>'--'+k+':'+P[k]).join(';')+';--r:8px;color-scheme:'+(d?'dark':'light')+';background:var(--bg);color:var(--ink);height:100%;overflow-y:auto;';};
+const on=c=>c?'background:var(--acc);color:#fff;border-color:var(--acc);':'';
+const pd=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d);};
+const add=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const fm=d=>String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0')+'/'+d.getFullYear();
+const NOW0=(()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate());})();
+const TD=iso(NOW0);
+const RD=n=>iso(add(NOW0,n));
+const KCMAX=1000000;
+class Component extends DCLogic{
+_h=hook(this);
+state={step:'start',email:me().email,nick:'',msg:'',returning:false};
+renderVals(){const s=this.state;
+return {root:tv(),isStart:s.step==='start',isPick:s.step==='pick',isNew:s.step==='new',isIn:s.step==='in',email:s.email,nick:s.nick,msg:s.msg,
+initial:(s.nick||'?').slice(0,1).toUpperCase(),welcome:s.returning?'Chào mừng trở lại, '+s.nick:'Tạo tài khoản thành công',
+nextHref:s.returning?'Home.dc.html':'Setup.dc.html',nextLabel:s.returning?'Vào giao diện chính':'Tiếp tục thiết lập',
+toPick:()=>this.setState({step:'pick',msg:''}),back:()=>this.setState({step:'start',msg:''}),
+setEmail:e=>this.setState({email:e.target.value.trim().toLowerCase()}),
+setNick:e=>this.setState({nick:e.target.value.toLowerCase(),msg:''}),
+checkAcc:()=>{const em=s.email;if(!/^[a-z0-9._%+-]+@gmail\.com$/i.test(em)){this.setState({msg:'Gmail chưa đúng định dạng.'});return;}
+const users=ST().users||{};if(users[em]){SETK('me',{email:em,nick:users[em]});SETK('session',true);if(ST().setupComplete===undefined)SETK('setupComplete',true);this.setState({step:'in',nick:users[em],returning:true,msg:''});if(window.self===window.top)setTimeout(()=>{try{window.location.href='Home.dc.html';}catch(e){}},900);}
+else this.setState({step:'new',nick:'',msg:''});},
+create:()=>{const n=s.nick;if(!/^[a-z0-9_]{3,20}$/.test(n)){this.setState({msg:'Nickname không hợp lệ. Chỉ dùng a–z, 0–9, dấu gạch dưới và dài 3–20 ký tự.'});return;}
+const users=ST().users||{};if(Object.keys(users).some(k=>String(users[k]).toLowerCase()===n.toLowerCase()&&k!==s.email)){this.setState({msg:'Nickname này đã có người dùng, chọn tên khác.'});return;}
+SETK('users',{...users,[s.email]:n});SETK('me',{email:s.email,nick:n});SETK('session',true);SETK('setupComplete',false);this.setState({step:'in',returning:false,msg:''});if(window.self===window.top)setTimeout(()=>{try{window.location.href='Setup.dc.html';}catch(e){}},900);}};}
+}
+</script>
+</body>
+</html>

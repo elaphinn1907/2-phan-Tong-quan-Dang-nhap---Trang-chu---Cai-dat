@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vocab</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&amp;family=Mali:wght@400;600&amp;family=Nunito:wght@400;600;700&amp;family=Pacifico&amp;family=Quicksand:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+html,body{height:100%;margin:0}
+x-dc{display:block;height:100%}
+*{box-sizing:border-box}
+body{font-family:'Nunito',system-ui,sans-serif;font-size:15px}
+button,input,select,textarea{font-family:inherit;color:inherit}
+button{cursor:pointer}
+.card{background:var(--card);border:1.5px solid var(--bd);border-radius:var(--r);box-shadow:0 2px 0 var(--bd)}
+.btn{min-height:46px;padding:0 20px;border:0;border-radius:var(--r);background:var(--acc);color:#fff;font:700 15px 'Quicksand',sans-serif;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.btn:disabled{opacity:.45;cursor:default}
+.ghost,.chip{min-height:44px;padding:0 16px;border:1.5px solid var(--bd);border-radius:var(--r);background:var(--card);color:var(--acc2);font:700 14px 'Quicksand',sans-serif}
+.fld{width:100%;min-height:46px;border:1.5px solid var(--bd);border-radius:8px;background:var(--card);padding:0 12px;font-size:15px}
+.lb{font:700 12px 'Quicksand',sans-serif;letter-spacing:.05em;color:var(--acc2);margin-bottom:6px;text-transform:uppercase}
+.h1{font:700 34px 'Baloo 2',cursive;margin:0;line-height:1.2}
+.sub{font-size:14px;opacity:.85;margin:0;line-height:1.6}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.msg{font-size:14px;line-height:1.6;background:var(--soft);border:1.5px dashed var(--bd);border-radius:var(--r);padding:10px 12px}
+.logo{width:40px;height:40px;border-radius:8px;background:var(--acc);color:#fff;display:inline-flex;align-items:center;justify-content:center;font:700 22px 'Baloo 2'}
+@media(max-width:640px){.h1{font-size:28px}}
+.top{display:flex;justify-content:space-between;align-items:center;padding:10px 20px;background:var(--head);position:relative;gap:10px}
+.bt{font:400 24px 'Pacifico',cursive;margin-left:10px;color:var(--acc2)}
+.menu{position:absolute;right:0;top:52px;z-index:5;padding:12px;display:flex;flex-direction:column;gap:8px;min-width:210px}
+.nav{display:flex;gap:2px;padding:0 14px;background:var(--soft);border-bottom:1.5px solid var(--bd);overflow-x:auto}
+.nv{border:0;border-bottom:3px solid transparent;background:none;min-height:48px;padding:0 14px;font:700 15px 'Quicksand',sans-serif;color:var(--acc2);white-space:nowrap}
+.nv .s{display:none}
+.bd2{background:var(--acc);color:#fff;border-radius:6px;font-size:11px;padding:1px 6px;margin-left:6px}
+.main{flex:1;min-height:0;overflow-y:auto;padding:24px 20px 40px}
+.col{max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+.col.w{max-width:1200px}
+.pad{padding:16px}.stack{display:flex;flex-direction:column;gap:12px}
+.h2{font:700 22px 'Baloo 2',cursive}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.two2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.wk{font:700 13px 'Quicksand',sans-serif;color:var(--acc2);background:var(--head);border-radius:6px;padding:6px 12px;align-self:flex-start}
+.ls{display:flex;gap:10px;align-items:center;padding:12px;text-align:left;width:100%}
+.ln{flex:1;font-weight:700;line-height:1.4;font-size:17px}.lm{font-size:13px;white-space:nowrap}
+.ck{width:28px;height:28px;border:1.5px solid var(--bd);border-radius:6px;display:inline-flex;align-items:center;justify-content:center;flex:none;font-weight:700}
+.bot{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px}
+.fc{max-width:620px;margin:0 auto;display:flex;flex-direction:column;gap:14px;width:100%}
+.face{min-height:300px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px;text-align:center;width:100%}
+.big{font:700 38px 'Baloo 2',cursive;line-height:1.2}.sm{font-size:15px;line-height:1.6}
+.pbar{flex:1;height:12px;border:1.5px solid var(--bd);border-radius:6px;background:var(--card);overflow:hidden}
+.rates{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.rt{min-height:56px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:12px;padding:4px}
+.x2{width:44px;padding:0}
+.modes{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.md{min-height:56px;padding:6px;font:700 13px 'Quicksand',sans-serif;color:var(--acc2)}
+.op{width:100%;min-height:52px;display:flex;gap:10px;align-items:center;padding:10px 12px;text-align:left;font-weight:700}
+.kn{width:24px;height:24px;border:1.5px solid var(--bd);border-radius:6px;display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex:none}
+.q{font-size:19px;line-height:1.6;text-align:center;margin:0}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.kp{padding:10px 12px}.kp b{display:block;font:700 26px 'Baloo 2',cursive}
+.tbl{background:var(--card);border:1.5px solid var(--bd);border-radius:var(--r);overflow:hidden}
+.sr{display:grid;grid-template-columns:minmax(160px,1fr) 56px 64px 84px 96px 100px 120px 110px 252px;align-items:center}
+.sr>div{padding:8px 6px;border-bottom:1px dotted var(--bd);font-size:14px}.s-name{font-weight:700;font-size:15px}
+.srh{background:var(--head);color:var(--acc2);font:700 14px 'Quicksand',sans-serif}
+.s-r{display:flex;gap:4px}
+.rb{min-height:40px;flex:1;border:1.5px solid var(--bd);border-radius:6px;background:var(--card);color:var(--acc2);font:700 12px 'Quicksand',sans-serif;padding:0 4px}
+.badge{display:inline-block;border-radius:6px;padding:3px 8px;font-weight:700;font-size:12px}
+.fl{display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:8px 0;border-bottom:1px dotted var(--bd)}
+.cell{border:1.5px solid var(--bd);border-radius:5px;min-height:28px;font-size:10px;display:flex;align-items:center;justify-content:center;background:var(--card)}
+@media(max-width:640px){
+.top{padding:8px 12px}.bt{font-size:20px}
+.nav{order:3;border-bottom:0;border-top:1.5px solid var(--bd);padding:0;overflow:visible}
+.nv{flex:1;padding:0 2px;font-size:11px;border-bottom:0;border-top:3px solid transparent;min-height:56px}
+.nv .f{display:none}.nv .s{display:inline}.bd2{margin-left:2px}
+.main{padding:14px 12px 20px}.two{grid-template-columns:1fr}
+.ls{flex-wrap:wrap}.ln{flex:1 1 100%}
+.big{font-size:30px}.three{gap:6px}.kp b{font-size:20px}
+.col.w{max-width:900px}
+.srh{display:none}
+.sr{grid-template-columns:repeat(4,1fr);background:var(--card);border:1.5px solid var(--bd);border-radius:var(--r);margin-bottom:10px;padding:6px}
+.sr>div{border:0;padding:4px}
+.s-name{grid-column:1/-1;font-weight:700;font-size:16px}.s-due,.s-st{grid-column:span 2}.s-l,.s-r{grid-column:1/-1}
+.s-r{flex-wrap:wrap}.rb{flex:1 1 45%}
+.s-due::before{content:'Hạn ôn: '}.s-l::before{content:'Gần nhất: '}
+.tbl{border:0;background:transparent;overflow:visible}
+}
+.back{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:8px;background:var(--card);color:var(--acc2);border:1.5px solid var(--bd);font:700 14px 'Quicksand',sans-serif;text-decoration:none}
+.tt{font:700 20px 'Baloo 2',cursive;color:var(--acc2)}
+.acct{width:44px;height:44px;border-radius:8px;border:1.5px solid var(--bd);background:var(--card);color:var(--acc2);display:inline-flex;align-items:center;justify-content:center}
+@media(max-width:640px){.st,.bt{display:none}}
+.bot2{flex:none;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;margin:0 20px 12px}@media(max-width:640px){.bot2{margin:0 12px 8px}}
+</style>
+</helmet>
+<div style="{{root}}">
+<div class="top"><div class="row" style="flex-wrap:nowrap"><a class="back" href="Home.dc.html">‹ Trang chủ</a><span class="logo" style="margin-left:8px">V</span><span class="bt">Vocab</span></div>
+<div class="row" style="flex-wrap:nowrap"><span class="chip st" style="display:inline-flex;align-items:center">Chuỗi: 1</span><a class="acct" href="Setup.dc.html" aria-label="Thiết lập"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg></a><button class="acct" onClick="{{toggleMenu}}" aria-label="Tài khoản"><sc-if hint-placeholder-val="{{ false }}" value="{{avatarIsImage}}"><img src="{{avatar}}" alt="Avatar" style="width:30px;height:30px;border-radius:50%;object-fit:cover"></sc-if><sc-if hint-placeholder-val="{{ false }}" value="{{!avatarIsImage}}">{{avatar}}</sc-if></button>
+<sc-if hint-placeholder-val="{{ false }}" value="{{menu}}"><div class="card menu"><div class="sub">{{email}}</div><div class="sub">Google Calendar: đã liên kết</div><button class="btn" onClick="{{logout}}">Đăng xuất</button></div></sc-if></div></div>
+<nav class="nav"><sc-for hint-placeholder-count="3" list="{{tabs}}" as="t"><button class="nv" style="{{t.style}}" onClick="{{t.go}}"><span class="f">{{t.full}}</span><span class="s">{{t.short}}</span><sc-if hint-placeholder-val="{{ false }}" value="{{t.badge}}"><span class="bd2">{{t.badge}}</span></sc-if></button></sc-for></nav>
+<div class="main"><div class="{{colCls}}">
+<sc-if hint-placeholder-val="{{ false }}" value="{{out}}"><div class="card pad stack" style="max-width:460px;margin:20px auto"><h1 class="h1">Đã đăng xuất</h1><p class="sub">Bạn đã đăng xuất khỏi tài khoản {{nick}}.</p><button class="btn" onClick="{{login}}">Đăng nhập lại</button></div></sc-if>
+<sc-if hint-placeholder-val="{{ false }}" value="{{inn}}">
+
+<sc-if hint-placeholder-val="{{ false }}" value="{{show.pick}}">
+<h1 class="h1">Học thẻ</h1><p class="sub">Chọn bài muốn học rồi bấm Tiếp tục.</p>
+<div class="row"><sc-for hint-placeholder-count="3" list="{{steps}}" as="p"><button class="chip" style="{{p.style}}" onClick="{{p.go}}">{{p.label}}</button></sc-for></div>
+<div><div class="lb">Chọn nhanh cả tuần</div><div class="row"><sc-for hint-placeholder-count="3" list="{{weekBtns}}" as="w"><button class="chip" style="{{w.style}}" onClick="{{w.pick}}">{{w.label}}</button></sc-for></div></div>
+<input class="fld" type="text" value="{{q}}" onChange="{{setQ}}" placeholder="Tìm tên bài học…" aria-label="Tìm bài học">
+<div class="row"><sc-for hint-placeholder-count="3" list="{{cats}}" as="c"><button class="chip" style="{{c.style}}" onClick="{{c.pick}}">{{c.label}}</button></sc-for></div>
+<div class="sub" style="text-align:right">Hoàn thành: 0/{{count}} bài</div>
+<sc-for hint-placeholder-count="3" list="{{items}}" as="it"><sc-if hint-placeholder-val="{{ false }}" value="{{it.head}}"><div class="wk">{{it.label}}</div></sc-if><sc-if hint-placeholder-val="{{ false }}" value="{{it.row}}"><button class="card ls" style="{{it.style}}" onClick="{{it.pick}}"><span class="ln">{{it.name}}</span><span class="lm">{{it.meta}}</span><span class="ck" style="{{it.ck}}">{{it.mark}}</span></button></sc-if></sc-for>
+
+</sc-if>
+
+<sc-if hint-placeholder-val="{{ false }}" value="{{show.mode}}">
+<h1 class="h1">Học thẻ</h1><p class="sub">Chọn cách học: lật thẻ toàn bộ hoặc đi theo lộ trình.</p>
+<div class="row"><sc-for hint-placeholder-count="3" list="{{steps}}" as="p"><button class="chip" style="{{p.style}}" onClick="{{p.go}}">{{p.label}}</button></sc-for></div>
+<div class="card pad"><div>Bài đang chọn: <b>{{selName}}</b> · {{selWords}} từ</div><div class="row" style="margin-top:8px"><button class="ghost" onClick="{{toPick}}">Đổi bài</button></div></div>
+<div class="two">
+<div class="card pad stack"><div class="h2">Học toàn bộ</div><p class="sub">Lật thẻ tất cả từ của bài một lượt, tự chấm mức nhớ 1–5 sao.</p>
+<div><div class="lb">Bộ từ</div><div class="row"><sc-for hint-placeholder-count="3" list="{{boChips}}" as="c"><button class="chip" style="{{c.style}}" onClick="{{c.pick}}">{{c.label}}</button></sc-for></div></div>
+<div><div class="lb">Mặt trước thẻ</div><div class="row"><sc-for hint-placeholder-count="3" list="{{frontChips}}" as="c"><button class="chip" style="{{c.style}}" onClick="{{c.pick}}">{{c.label}}</button></sc-for></div></div>
+<div><div class="lb">Tuỳ chọn</div><div class="row"><label class="row"><input type="checkbox" checked="{{set.shuf}}" onChange="{{togShuf}}" style="width:22px;height:22px;accent-color:var(--acc)">Xáo trộn</label><label class="row"><input type="checkbox" checked="{{set.read}}" onChange="{{togRead}}" style="width:22px;height:22px;accent-color:var(--acc)">Tự đọc từ</label></div></div>
+<div class="row" style="justify-content:space-between"><span>{{selWords}} thẻ</span><button class="btn" onClick="{{startCards}}">Bắt đầu học</button></div></div>
+<div class="card pad stack"><div class="h2">Học theo lộ trình</div><p class="sub">Chia bài thành các chặng nhỏ, có sao và rương thưởng.</p><div style="flex:1"></div><div class="row" style="justify-content:flex-end"><button class="btn" onClick="{{toSetup}}">Chọn số từ mỗi lượt</button></div></div>
+</div></sc-if>
+
+<sc-if hint-placeholder-val="{{ false }}" value="{{show.setup}}">
+<h1 class="h1">Học theo lộ trình</h1><p class="sub">Bài được chia thành các chặng nhỏ, học xong chặng này mới mở chặng sau.</p>
+<div class="row"><sc-for hint-placeholder-count="3" list="{{steps}}" as="p"><button class="chip" style="{{p.style}}" onClick="{{p.go}}">{{p.label}}</button></sc-for></div>
+<div class="card pad"><div>Bài đang chọn: <b>{{selName}}</b> · {{selWords}} từ</div><div class="row" style="margin-top:8px"><button class="ghost" onClick="{{toPick}}">Đổi bài</button></div></div>
+<div class="card pad stack"><div class="lb">Mỗi lượt (chặng) học bao nhiêu từ?</div>
+<div class="row"><sc-for hint-placeholder-count="3" list="{{sizeChips}}" as="c"><button class="chip" style="{{c.style}}" onClick="{{c.pick}}">{{c.label}}</button></sc-for><input class="fld" style="width:90px" type="text" inputmode="numeric" value="{{size}}" onChange="{{setSize}}" aria-label="Số từ mỗi lượt"></div>
+<div class="lb">Thứ tự từ</div><div class="row"><sc-for hint-placeholder-count="3" list="{{ordChips}}" as="c"><button class="chip" style="{{c.style}}" onClick="{{c.pick}}">{{c.label}}</button></sc-for></div>
+<div style="font-size:16px">{{selWords}} từ → khoảng <b>{{nStages}} chặng</b>.</div>
+<div class="row" style="justify-content:space-between"><button class="ghost" onClick="{{toMode}}">Quay lại</button><button class="btn" onClick="{{toPath}}">Bắt đầu lộ trình</button></div></div>
+</sc-if>
+
+<sc-if hint-placeholder-val="{{ false }}" value="{{show.path}}">
+<h1 class="h1">Lộ trình</h1><p class="sub">Mỗi chặng {{size}} từ. Hoàn thành Flashcard để mở khóa chặng tiếp theo.</p>
+<div class="card pad"><div class="lb">Bài đang học</div><b>{{selName}}</b><div class="row" style="margin-top:8px"><button class="ghost" onClick="{{toMode}}">Đổi bài / chế độ</button><button class="ghost" onClick="{{toSetup}}">Đổi số từ mỗi lượt</button></div></div>
+<div class="three"><div class="card kp"><b>{{selWords}}</b><span class="lb">Từ trong lộ trình</span></div><div class="card kp"><b>{{stageDone}}/{{nStages}}</b><span class="lb">Chặng xong</span></div><div class="card kp"><b>{{starSum}}/{{maxStars}}</b><span class="lb">Sao</span></div></div>
+<div class="msg">Lộ trình dành riêng cho bạn: bài có <b>{{selWords}} từ</b>, chia thành <b>{{nStages}} chặng</b>. Học xong mỗi chặng, làm Practice để lấy sao.</div>
+<sc-for hint-placeholder-count="3" list="{{stages}}" as="g"><div class="card pad stack" style="{{g.style}}"><div class="row" style="justify-content:space-between"><b>Chặng {{g.n}}</b><span class="sub">{{g.stat}}</span></div><div class="sub"><i>{{g.words}}</i></div><div class="row" style="flex-wrap:nowrap"><button class="ghost" style="flex:1" disabled="{{g.lock}}" onClick="{{g.fc}}">Flashcard</button><button class="btn" style="flex:1" disabled="{{g.lock}}" onClick="{{g.pr}}">Practice</button></div></div></sc-for>
+<div class="card pad" style="text-align:center"><div class="lb">Đấu trường tổng hợp</div>Ôn toàn bộ bài học sau khi qua các chặng ({{selWords}} từ).</div>
+<div class="card pad" style="text-align:center"><div class="lb">Kho báu tri thức</div><b>Gom đủ 3 sao ở mọi chặng ({{starSum}}/{{maxStars}})</b></div>
+</sc-if>
+
+<sc-if hint-placeholder-val="{{ false }}" value="{{show.cards}}"><div class="fc">
+<div class="row" style="flex-wrap:nowrap"><button class="ghost x2" onClick="{{closeCards}}" aria-label="Đóng">×</button><div class="pbar"><div style="{{pbar}}"></div></div><span class="sub">{{progress}}</span></div>
+<sc-if hint-placeholder-val="{{ false }}" value="{{fdone}}"><div class="card pad stack" style="text-align:center"><div class="h2">Hoàn thành!</div><p class="sub">Điểm nhớ trung bình: <b>{{avg}}</b> / 5 · Đã thuộc hẳn: {{mastN}} thẻ.</p><button class="btn" onClick="{{closeCards}}">Quay lại</button></div></sc-if>
+<sc-if hint-placeholder-val="{{ false }}" value="{{fshow}}">
+<button class="card face" onClick="{{flip}}" style="{{faceStyle}}"><span class="lb">{{face.lab}}</span><span class="big">{{face.big}}</span><span class="sm">{{face.sm}}</span></button>
+<div class="rates"><sc-for hint-placeholder-count="3" list="{{rates}}" as="r"><button class="card rt" disabled="{{r.dis}}" onClick="{{r.pick}}" style="{{r.style}}"><b>{{r.n}}</b><span>{{r.l}}</span></button></sc-for></div>
+<div class="row" style="justify-content:space-between;flex-wrap:nowrap"><button class="ghost x2" onClick="{{prev}}" aria-label="Thẻ trước">‹</button><button class="chip" style="{{mastStyle}}" onClick="{{mast}}">Đã thuộc hẳn</button><button class="ghost x2" onClick="{{next}}" aria-label="Thẻ sau">›</button></div>
+<p class="sub" style="text-align:center">Chạm thẻ để lật. Chấm 1–5 để sang thẻ kế tiếp.</p></sc-if></div></sc-if>
+
+<sc-if hint-placeholder-val="{{ false }}" value="{{show.pset}}">
+<h1 class="h1">Luyện tập</h1><p class="sub">Chọn dạng bài và số câu, hệ thống tự cập nhật mức nhớ.</p>
+<div class="card pad stack">
+<div class="two"><div><div class="lb">Bài học</div><select class="fld" aria-label="Bài học"><sc-for hint-placeholder-count="3" list="{{lessonOpts}}" as="o"><option value="{{o}}">{{o}}</option></sc-for></select></div><div><div class="lb">Nguồn từ</div><select class="fld" aria-label="Nguồn từ"><option>Từ chưa lưu trữ</option><option>Tất cả từ</option></select></div></div>
+<div class="lb">Dạng bài</div><div class="modes"><sc-for hint-placeholder-count="3" list="{{modes}}" as="m"><button class="card md" style="{{m.style}}" onClick="{{m.pick}}">{{m.label}}</button></sc-for></div>
+<div class="sub">Bản mẫu: mỗi lần làm 3 câu. Nối từ có bài riêng, các dạng còn lại dùng bài chọn từ hợp ngữ cảnh.</div>
+<div class="row" style="justify-content:flex-end"><button class="btn" onClick="{{startPractice}}">Bắt đầu</button></div></div>
+</sc-if>
+
+<sc-if hint-placeholder-val="{{ false }}" value="{{show.qz}}"><div class="fc">
+<div class="row" style="flex-wrap:nowrap"><button class="ghost x2" onClick="{{closeP}}" aria-label="Đóng">×</button><div class="pbar"><div style="{{qbar}}"></div></div><span class="sub">{{qprog}}</span></div>
+<div class="card pad stack"><div class="lb" style="text-align:center">Chọn từ hợp ngữ cảnh</div><p class="q">{{qq.pre}} <span style="{{blankStyle}}">{{blank}}</span> {{qq.post}}</p>
+<sc-for hint-placeholder-count="3" list="{{opts}}" as="o"><button class="card op" style="{{o.style}}" onClick="{{o.pick}}"><span class="kn">{{o.n}}</span>{{o.t}}</button></sc-for></div>
+<sc-if hint-placeholder-val="{{ false }}" value="{{answered}}"><div style="{{fbStyle}}">{{fb}}</div>
+<div class="card pad"><b>{{qq.word}}</b> {{qq.ipa}} · {{qq.mean}}<div class="sub" style="margin-top:6px">{{qq.ex}}</div></div>
+<div class="card pad"><b>Các đáp án còn lại</b><sc-for hint-placeholder-count="3" list="{{others}}" as="x"><div style="margin-top:6px">{{x}}</div></sc-for></div>
+<div class="row" style="justify-content:center"><button class="btn" onClick="{{nextQ}}">Tiếp tục</button></div></sc-if></div></sc-if>
+
+<sc-if hint-placeholder-val="{{ false }}" value="{{show.mt}}"><div class="fc">
+<div class="row" style="flex-wrap:nowrap"><button class="ghost x2" onClick="{{closeP}}" aria-label="Đóng">×</button><div class="pbar"><div style="{{mbar}}"></div></div><span class="sub">{{mprog}}</span></div>
+<div class="card pad stack"><div class="lb" style="text-align:center">Nối từ với nghĩa</div>
+<div class="two2"><div class="stack"><sc-for hint-placeholder-count="3" list="{{mL}}" as="a"><button class="card op" style="{{a.style}}" onClick="{{a.pick}}">{{a.t}}</button></sc-for></div><div class="stack"><sc-for hint-placeholder-count="3" list="{{mR}}" as="b"><button class="card op" style="{{b.style}}" onClick="{{b.pick}}">{{b.t}}</button></sc-for></div></div></div>
+<sc-if hint-placeholder-val="{{ false }}" value="{{mMsg}}"><div class="msg" style="text-align:center">{{mMsg}}</div></sc-if>
+<sc-if hint-placeholder-val="{{ false }}" value="{{mAll}}"><div class="row" style="justify-content:center"><button class="btn" onClick="{{nextM}}">Tiếp tục</button></div></sc-if></div></sc-if>
+
+<sc-if hint-placeholder-val="{{ false }}" value="{{show.pdone}}"><div class="card pad stack fc" style="text-align:center"><div class="h2">Hoàn thành bài luyện tập</div><p class="sub">{{doneText}}</p><div class="row" style="justify-content:center"><button class="ghost" onClick="{{again}}">Làm lại</button><button class="btn" onClick="{{closeP}}">Về luyện tập</button></div></div></sc-if>
+
+<sc-if hint-placeholder-val="{{ false }}" value="{{show.sr}}">
+<h1 class="h1">Spaced Repetition</h1><p class="sub">Theo dõi ôn cách quãng từng phần bài (hôm nay: {{todayF}}). Chấm đánh giá để cập nhật hạn ôn tiếp theo.</p>
+<div class="row"><sc-for hint-placeholder-count="3" list="{{srChips}}" as="c"><button class="chip" style="{{c.style}}" onClick="{{c.pick}}">{{c.label}}</button></sc-for></div>
+<input class="fld" type="text" value="{{srQ}}" onChange="{{setSrQ}}" placeholder="Tìm tên bài…" aria-label="Tìm bài">
+<sc-if hint-placeholder-val="{{ false }}" value="{{msg}}"><div class="msg">{{msg}}</div></sc-if>
+<div class="tbl"><div class="sr srh"><div>Bài</div><div>Phần</div><div>Từ</div><div>Độ khó</div><div>Chu kỳ</div><div>Hạn ôn</div><div>Trạng thái</div><div>Gần nhất</div><div>Đánh giá</div></div>
+<sc-for hint-placeholder-count="3" list="{{srRows}}" as="r"><div class="sr"><div class="s-name">{{r.lesson}}</div><div>{{r.part}}</div><div>{{r.words}} từ</div><div>{{r.df}}</div><div>Chu kỳ {{r.cycle}}/10</div><div class="s-due">{{r.dueF}}</div><div class="s-st"><span class="badge" style="{{r.stStyle}}">{{r.status}}</span></div><div class="s-l">{{r.last}}</div><div class="s-r"><sc-for hint-placeholder-count="3" list="{{r.btns}}" as="b"><button class="rb" onClick="{{b.go}}">{{b.l}}</button></sc-for></div></div></sc-for></div>
+<div class="sub">Mô phỏng theo logic code: Quên nhiều thì ôn bổ sung sau 1 ngày, còn lại sang chu kỳ kế tiếp. Sẽ khớp lại chi tiết khi làm logic thật.</div>
+</sc-if>
+
+<sc-if hint-placeholder-val="{{ false }}" value="{{show.vocab}}">
+<h1 class="h1">Từ vựng</h1><p class="sub">Chia file theo thư mục, tải file từ máy lên, dùng AI để tách thành bài học mới.</p>
+<sc-if hint-placeholder-val="{{ false }}" value="{{msg}}"><div class="msg">{{msg}}</div></sc-if>
+<div class="card pad stack"><div class="lb">Thư mục</div><div class="row"><sc-for hint-placeholder-count="3" list="{{folderChips}}" as="f"><button class="chip" style="{{f.style}}" onClick="{{f.pick}}">{{f.label}}</button></sc-for></div>
+<div class="row"><input class="fld" style="flex:1 1 160px;width:auto" type="text" value="{{newFolder}}" onChange="{{setNF}}" placeholder="Tên thư mục mới" aria-label="Tên thư mục mới"><button class="ghost" onClick="{{addFolder}}">Thêm thư mục</button></div></div>
+<div class="card pad stack"><div class="lb">Tải file từ máy</div><input class="fld" style="padding:10px" type="file" accept=".txt,.csv,.xlsx,.docx,.pdf" onChange="{{upload}}" aria-label="Chọn file từ máy"><div class="sub">File sẽ vào thư mục đang chọn: {{folderName}}.</div></div>
+<div class="card pad stack"><div class="lb">File trong: {{folderName}}</div><sc-for hint-placeholder-count="3" list="{{files}}" as="f"><div class="fl"><div style="flex:1 1 180px"><b>{{f.name}}</b><div class="sub">{{f.meta}}</div></div><div class="row"><button class="ghost" onClick="{{f.learn}}">Học flashcard</button><button class="ghost" style="{{f.aiStyle}}" onClick="{{f.pickAi}}">Chọn cho AI</button></div></div></sc-for></div>
+<div class="card pad stack"><div class="lb">AI phân loại và sắp xếp</div><div class="sub">File đang chọn: <b>{{aiName}}</b></div><textarea class="fld" rows="5" style="padding:10px;line-height:1.5" value="{{prompt}}" onChange="{{setPrompt}}" aria-label="Prompt có sẵn"></textarea><button class="btn" onClick="{{runAi}}">Chạy AI</button>
+<sc-if hint-placeholder-val="{{ false }}" value="{{aiRes}}"><div class="msg">AI đề xuất {{aiCount}} bài học mới (bản mẫu, chưa gọi AI thật).</div><sc-for hint-placeholder-count="3" list="{{aiList}}" as="a"><div class="fl"><b>{{a.name}}</b><span class="sub">{{a.words}} từ</span></div></sc-for><button class="btn" onClick="{{createLessons}}">Tạo bài học</button></sc-if></div>
+<div class="card pad stack"><div class="lb">Thêm bài thủ công</div>
+<input class="fld" type="text" value="{{form.name}}" onChange="{{setName}}" placeholder="Tên bài" aria-label="Tên bài">
+<div class="two"><div><div class="lb">Ngày chép</div><input class="fld" type="date" value="{{form.date}}" onChange="{{setDate}}" aria-label="Ngày chép"></div><div><div class="lb">Số từ</div><input class="fld" type="text" inputmode="numeric" value="{{form.words}}" onChange="{{setWords}}" placeholder="45" aria-label="Số từ"></div></div>
+<div class="row"><sc-for hint-placeholder-count="3" list="{{dfChips}}" as="c"><button class="chip" style="{{c.style}}" onClick="{{c.pick}}">{{c.label}}</button></sc-for></div>
+<sc-if hint-placeholder-val="{{ false }}" value="{{hasPlan}}"><div class="msg">Tách thành <b>{{np}} phần</b> (tối đa 20 từ mỗi phần): {{sizes}}. Ôn lần 1: <b>{{first}}</b>. Khoảng cách 10 chu kỳ (ngày): {{gaps}}</div></sc-if>
+<button class="btn" onClick="{{saveLesson}}">Lưu bài</button></div>
+</sc-if>
+
+<sc-if hint-placeholder-val="{{ false }}" value="{{show.stats}}">
+<h1 class="h1">Thống kê</h1><p class="sub">Nhìn lại nhịp học của bạn.</p>
+<div class="two2" style="grid-template-columns:repeat(auto-fit,minmax(130px,1fr))"><sc-for hint-placeholder-count="3" list="{{kpis}}" as="k"><div class="card kp"><b>{{k.v}}</b><span class="lb">{{k.l}}</span></div></sc-for></div>
+<div class="card pad"><div class="lb">30 ngày gần đây</div><div style="display:grid;grid-template-columns:repeat(10,1fr);gap:5px"><sc-for hint-placeholder-count="3" list="{{heat}}" as="h"><div class="cell" style="{{h.style}}">{{h.n}}</div></sc-for></div></div>
+<div class="card pad"><div class="lb">7 ngày qua</div><div style="display:flex;align-items:flex-end;gap:8px;height:120px"><sc-for hint-placeholder-count="3" list="{{week}}" as="w"><div style="flex:1;text-align:center;font-size:12px"><div style="{{w.bar}}"></div>{{w.l}}</div></sc-for></div></div><div class="card pad"><div class="lb">Phân bố mức nhớ</div><div style="display:flex;align-items:flex-end;gap:8px;height:120px"><sc-for hint-placeholder-count="3" list="{{dist}}" as="w"><div style="flex:1;text-align:center;font-size:12px"><div style="{{w.bar}}"></div>{{w.l}}</div></sc-for></div></div><div class="card pad"><div class="lb">Lịch ôn 7 ngày tới</div><div style="display:flex;align-items:flex-end;gap:8px;height:120px"><sc-for hint-placeholder-count="3" list="{{ahead}}" as="w"><div style="flex:1;text-align:center;font-size:12px"><div style="{{w.bar}}"></div>{{w.l}}</div></sc-for></div></div><div class="card pad stack"><div class="lb">Từ hay sai</div><sc-for hint-placeholder-count="3" list="{{wrongW}}" as="x"><div class="fl"><span><b>{{x.w}}</b> · {{x.m}}</span><span class="badge" style="background:var(--soft)">sai {{x.n}} lần</span></div></sc-for></div>
+</sc-if>
+
+<sc-if hint-placeholder-val="{{ false }}" value="{{show.settings}}">
+<h1 class="h1">Cài đặt</h1>
+<div class="card pad stack">
+<div><div class="lb">Giọng đọc</div><div class="row" style="flex-wrap:nowrap"><select class="fld" aria-label="Giọng đọc"><option>Tự động</option><option>Giọng Anh</option><option>Giọng Mỹ</option></select><button class="ghost">Thử</button></div></div>
+<div><div class="lb">Thu/phóng giao diện: {{fs}}%</div><div class="row" style="flex-wrap:nowrap"><button class="ghost x2" onClick="{{fsMinus}}">A-</button><input type="range" min="80" max="130" value="{{fs}}" onChange="{{setFs}}" aria-label="Thu phóng giao diện" style="flex:1;accent-color:var(--acc)"><button class="ghost x2" onClick="{{fsPlus}}">A+</button><button class="ghost" onClick="{{fsReset}}">100%</button></div></div>
+<div><div class="lb">Kích thước giao diện</div><select class="fld" aria-label="Kích thước giao diện"><option>Tự động theo màn hình</option><option>Điện thoại</option><option>Máy tính</option></select></div>
+
+<div><div class="lb">Giao diện</div><div class="row"><sc-for hint-placeholder-count="3" list="{{modeChips}}" as="t"><button class="chip" style="{{t.style}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for></div><div class="sub">Tự động: giao diện tối từ 19:00 đến 23:59.</div></div><div><div class="lb">Mục tiêu mỗi ngày (số từ)</div><input class="fld" type="text" value="20" aria-label="Mục tiêu mỗi ngày"></div>
+<div><div class="lb">Tuỳ chọn</div><sc-for hint-placeholder-count="3" list="{{opts}}" as="o"><label class="row" style="min-height:40px"><input type="checkbox" checked="{{o.on}}" onChange="{{o.tog}}" style="width:22px;height:22px;accent-color:var(--acc)">{{o.label}}</label></sc-for></div>
+<div class="row"><button class="ghost">Khảo sát cá nhân hóa</button><button class="ghost">Hướng dẫn</button><button class="ghost">Xóa dữ liệu trên máy này</button></div>
+<div class="row" style="justify-content:flex-end"><button class="btn" onClick="{{closeSettings}}">Xong</button></div></div>
+</sc-if>
+
+</sc-if>
+</div></div><sc-if hint-placeholder-val="{{ false }}" value="{{show.pick}}"><div class="card bot2"><span>Đang chọn: <b>{{selName}}</b></span><button class="btn" onClick="{{toMode}}">Tiếp tục</button></div></sc-if></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+const SKEY='tt-store';
+const ST=()=>{try{return JSON.parse(localStorage.getItem(SKEY)||'{}')||{};}catch(e){return {};}};
+const SETK=(k,v)=>{try{const o=ST();o[k]=v;localStorage.setItem(SKEY,JSON.stringify(o));}catch(e){}};
+const nkAcc=()=>ST().nk||{vn:['Acc chính','Acc phụ'],cn:['Acc chính','Acc phụ']};
+const me=()=>ST().me||{nick:'miuu',email:'hoc.sinh@gmail.com'};
+const hook=c=>{try{window.addEventListener('storage',e=>{if(e.key===SKEY)c.setState({_t:Date.now()});});}catch(x){}return 1;};
+const MODE=()=>ST().mode||'light';
+const saveMode=m=>SETK('mode',m);
+const isDark=()=>{const m=MODE();if(m==='dark')return true;if(m==='auto'){const h=new Date().getHours();return h>=19&&h<24;}return false;};
+const PL={bg:'#FFF9FB',soft:'#FFDEE7',head:'#FADADD',bd:'#FFE0D7',acc:'#FFBFB8',acc2:'#85536A',ink:'#493943',sel:'#E6E5FF',p3:'#CFEDFF',p4:'#D7F0D5',p5:'#FBE4C8',card:'#FFFFFF',good:'#39734D',bad:'#B34B60',btnText:'#493943'};
+const PD={bg:'#29252C',soft:'#35303A',head:'#403743',bd:'#574A59',acc:'#D69AB2',acc2:'#E8C6D5',ink:'#F4EDF2',sel:'#3A3544',p3:'#333B49',p4:'#303E37',p5:'#494035',card:'#312C34',good:'#9BD4AC',bad:'#F1A0B0',btnText:'#29252C'};
+const PALETTE=['#FFDEE7', '#FFE0D7', '#FADADD', '#FFE1CF', '#FBE4C8', '#D7F0D5', '#C7F0FB', '#C6F2F3', '#CFEDFF', '#D8EAFF', '#E6E5FF', '#EFE1FF', '#F8DEF9', '#FFBFB8', '#EDDACA'];
+const tv=()=>{const d=isDark(),P=d?PD:PL;return Object.keys(P).map(k=>'--'+k+':'+P[k]).join(';')+';--r:8px;color-scheme:'+(d?'dark':'light')+';background:var(--bg);color:var(--ink);height:100%;overflow-y:auto;';};
+const on=c=>c?'background:var(--acc);color:#fff;border-color:var(--acc);':'';
+const pd=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d);};
+const add=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const fm=d=>String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0')+'/'+d.getFullYear();
+const NOW0=(()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate());})();
+const TD=iso(NOW0);
+const RD=n=>iso(add(NOW0,n));
+const KCMAX=1000000;
+const INT=[1,4,10,20,45,90,150,240,330,450],FAC={'Dễ':1.15,'Trung bình':1,'Khó':0.85,'Rất khó':0.7},DF=['Dễ','Trung bình','Khó','Rất khó'],MUL={'Nhớ chưa chắc':1.2,'Nhớ tốt':2,'Rất dễ':2.5};
+const TODAY=NOW0,TI=iso(TODAY);
+const plan=(date,n,df)=>{const np=n>0?Math.ceil(n/20):0;if(!np||!date)return null;const b=Math.floor(n/np),r=n%np,sz=Array.from({length:np},(_,i)=>b+(i<r?1:0)),g=INT.map(x=>Math.max(1,Math.round(x*FAC[df])));return {np,sizes:sz.join(' + ')+' từ',gaps:g.join(' · '),first:fm(add(pd(date),g[0]))};};
+const W0=add(NOW0,-((NOW0.getDay()+6)%7));
+const GR=[{k:'A',l:'Tuần ('+fm(W0)+' – '+fm(add(W0,6))+')'},{k:'B',l:'Tuần ('+fm(add(W0,-7))+' – '+fm(add(W0,-1))+')'},{k:'N',l:'Bài mới thêm'}];
+const LS0=[
+{id:1,wk:'A',name:'Bản tin từ vựng số 2. Vietnamese Heritage powers contemporary art',date:iso(add(W0,4)),words:28,cat:'Bản tin từ vựng'},
+{id:2,wk:'A',name:'Đề cuối kì 1 Sở Bắc Ninh – năm học 2025-2026',date:iso(add(W0,3)),words:72,cat:'Đề thi/KSCL'},
+{id:3,wk:'A',name:'Đề cơ bản số 02',date:iso(add(W0,2)),words:45,cat:'Đề thi/KSCL'},
+{id:4,wk:'A',name:'Family and Relationships – Test 2',date:iso(add(W0,1)),words:88,cat:'LIVE N'},
+{id:5,wk:'A',name:'Family and Relationships – Test 1',date:iso(W0),words:59,cat:'LIVE N'},
+{id:6,wk:'B',name:'BTTV số 1. Cambridge picks "Human" as a word of the year 2026',date:iso(add(W0,-3)),words:28,cat:'Bản tin từ vựng'},
+{id:7,wk:'B',name:'Đề thi thử Sở GD-ĐT Hà Nội',date:iso(add(W0,-4)),words:55,cat:'Đề thi/KSCL'},
+{id:8,wk:'B',name:'Tổng ôn quảng cáo tờ rơi - Test 1',date:iso(add(W0,-5)),words:50,cat:'Cá nhân hóa'},
+{id:9,wk:'B',name:'Đề cơ bản số 1',date:iso(add(W0,-6)),words:61,cat:'Đề thi/KSCL'},
+{id:10,wk:'B',name:'Chuyên Thoại Ngọc Hầu',date:iso(add(W0,-7)),words:50,cat:'Cá nhân hóa'}];
+const CATS=['Tất cả','LIVE N','Cá nhân hóa','Đề thi/KSCL','Bản tin từ vựng'];
+const DECK=[['superficial','adj','/ˌsuːpəˈfɪʃl/','hời hợt/nông cạn/bề ngoài','Taking photos alone gives only a superficial understanding of local traditions.'],['heritage','n','/ˈherɪtɪdʒ/','di sản','Vietnamese heritage is reshaping contemporary art.'],['blend','v','/blend/','pha trộn/hòa quyện','Artists blend folk motifs with digital design.'],['embrace','v','/ɪmˈbreɪs/','đón nhận/ôm lấy','Young designers embrace traditional patterns.'],['guarantee','v','/ˌɡærənˈtiː/','đảm bảo','Practice does not guarantee a perfect score.'],['compete','v','/kəmˈpiːt/','cạnh tranh/thi đấu','Local films must compete with foreign blockbusters.']];
+const N=DECK.length;
+const QZ=[{pre:'Good music can',post:'language barriers and bring different cultures closer together.',opts:['imagine','separate','counteract','transcend'],a:3,word:'transcend',ipa:'/trænˈsend/',mean:'vượt qua/vượt lên trên',ex:'Âm nhạc hay có thể vượt qua rào cản ngôn ngữ và đưa các nền văn hóa gần nhau hơn.',oth:['imagine (v) — tưởng tượng','separate (v) — chia cắt/tách ra','counteract (v) — chống lại, làm mất tác dụng']},
+{pre:'Local films must',post:'with foreign blockbusters in cinemas every summer.',opts:['preserve','peak','displace','compete'],a:3,word:'compete',ipa:'/kəmˈpiːt/',mean:'cạnh tranh/thi đấu',ex:'Phim trong nước phải cạnh tranh với bom tấn nước ngoài tại rạp mỗi mùa hè.',oth:['preserve (v) — bảo tồn/giữ gìn','peak (v) — đạt đỉnh','displace (v) — thay thế; chiếm chỗ']},
+{pre:'The new documentary',post:'interest in folk music among high school students.',opts:['sparked','guaranteed','displaced','blended'],a:0,word:'spark',ipa:'/spɑːk/',mean:'châm ngòi/khơi dậy',ex:'Bộ phim tài liệu mới đã khơi dậy sự quan tâm đến dân ca ở học sinh trung học.',oth:['guaranteed (v) — đảm bảo','displaced (v) — thay thế','blended (v) — hòa trộn']}];
+const ML=['memorial','memorably','insight','spark','leave an impression on'],MR=['đài tưởng niệm/lễ tưởng niệm','một cách đáng nhớ','sự thấu hiểu','châm ngòi/khơi dậy','để lại ấn tượng với'],MO=[3,0,2,4,1];
+const MODES=['Tổng hợp','Trắc nghiệm','Ngữ cảnh','Nối từ','Quiz điền từ (ABCD)','Nghe & điền từ','Quiz đồng/trái nghĩa'];
+const SR0=[{lesson:'Đề cơ bản số 02',part:'P1',words:15,df:'Khó',cycle:2,due:RD(-2),last:'Nhớ tốt',extra:false},{lesson:'Đề cơ bản số 02',part:'P2',words:15,df:'Khó',cycle:2,due:RD(0),last:'Nhớ tốt',extra:false},{lesson:'Bản tin từ vựng số 2',part:'P1',words:14,df:'Trung bình',cycle:1,due:RD(1),last:'Nhớ chưa chắc',extra:false},{lesson:'Bản tin từ vựng số 2',part:'P2',words:14,df:'Trung bình',cycle:1,due:RD(0),last:'Rất dễ',extra:false},{lesson:'Family and Relationships – Test 1',part:'P1',words:20,df:'Dễ',cycle:3,due:RD(5),last:'Nhớ tốt',extra:false},{lesson:'Family and Relationships – Test 1',part:'P2',words:20,df:'Dễ',cycle:3,due:RD(2),last:'Quên nhiều',extra:true},{lesson:'Đề thi thử Sở GD-ĐT Hà Nội',part:'P1',words:19,df:'Khó',cycle:10,due:RD(20),last:'Nhớ tốt',extra:false}];
+const srSt=r=>r.extra?'Có ôn bổ sung':r.due<TI?'Quá hạn':r.due===TI?'Đến hạn':'Chưa đến hạn';
+const BADGE={'Quá hạn':'background:#fde0e0;color:#9a2230','Đến hạn':'background:#FFFCEB;color:#6b4800;border:1px solid #eadf9f','Chưa đến hạn':'background:var(--soft);color:var(--acc2)','Có ôn bổ sung':'background:#F2F7FD;color:#274a8a;border:1px solid #cfdcf3'};
+const F0=[{name:'BTTV số 1.docx',words:28,folder:'Bản tin từ vựng'},{name:'BTTV số 2.xlsx',words:28,folder:'Bản tin từ vựng'},{name:'Đề cơ bản số 02.pdf',words:45,folder:'Đề thi/KSCL'},{name:'Vocab cá nhân.csv',words:30,folder:'Cá nhân hóa'}];
+const PROMPT='Phân loại từ vựng theo chủ đề, sắp xếp A–Z trong từng nhóm, mỗi nhóm tối đa 20 từ. Với mỗi từ ghi loại từ, phiên âm, nghĩa tiếng Việt và 1 câu ví dụ.';
+const DONE='background:var(--p4);border-color:#347a4c;';
+class Component extends DCLogic{
+_h=hook(this);
+state={tab:0,sub:'pick',ps:'pset',sel:[1],q:'',cat:'Tất cả',lessons:LS0,set:{bo:'Tất cả',front:'Tiếng Anh',shuf:true,read:false},size:15,ord:'Theo thứ tự gốc',ci:0,flip:false,rate:{},mast:{},from:'mode',stage:0,stageDone:0,stars:{},mode:0,qi:0,pick:-1,score:0,mSel:-1,mDone:[],mWrong:0,mMsg:'',kind:'qz',sr:SR0,srF:'Tất cả',srQ:'',msg:'',fd:'Tất cả',folders:['Bản tin từ vựng','Đề thi/KSCL','Cá nhân hóa'],files:F0,newFolder:'',aiIdx:0,prompt:PROMPT,aiRes:null,form:{name:'',date:TD,words:'',df:'Trung bình'},theme:null,fs:100,menu:false,out:false,opt:{swipe:true,quiet:false,dark:false,remind:false}};
+S(p){this.setState(p);}
+renderVals(){const s=this.state;
+const view=s.tab===0?s.sub:s.tab===1?s.ps:['','','sr','vocab','stats','settings'][s.tab];
+const show={};['pick','mode','setup','cards','path','pset','qz','mt','pdone','sr','vocab','stats','settings'].forEach(k=>show[k]=view===k);
+const chip=(label,active,pick)=>({label,style:on(active),pick});
+const L=s.lessons,selL=L.filter(l=>s.sel.indexOf(l.id)>=0),selWords=selL.reduce((a,l)=>a+l.words,0),selName=selL.length?(selL.length>2?selL.length+' bài học':selL.map(l=>l.name).join(' + ')):'Chưa chọn bài';
+const nStages=Math.max(1,Math.ceil((selWords||N)/Math.max(1,s.size)));
+const items=[];GR.forEach(g=>{const ls=L.filter(l=>l.wk===g.k&&(!s.q||l.name.toLowerCase().indexOf(s.q.toLowerCase())>=0)&&(s.cat==='Tất cả'||l.cat===s.cat));if(!ls.length)return;items.push({head:true,row:false,label:g.l});
+ls.forEach(l=>{const on1=s.sel.indexOf(l.id)>=0;items.push({head:false,row:true,name:l.name,meta:fm(pd(l.date)).slice(0,5)+' · '+l.words+' từ',mark:on1?'✓':'',ck:on1?'background:var(--acc);color:#fff;border-color:var(--acc)':'',style:on1?'background:var(--sel);border-color:var(--acc)':'',pick:()=>this.S({sel:on1?s.sel.filter(x=>x!==l.id):[...s.sel,l.id]})});});});
+const weekBtns=GR.filter(g=>L.some(l=>l.wk===g.k)).map(g=>{const ids=L.filter(l=>l.wk===g.k).map(l=>l.id),all=ids.every(i=>s.sel.indexOf(i)>=0);return chip(g.l+' · '+ids.length+' bài',all,()=>this.S({sel:all?s.sel.filter(x=>ids.indexOf(x)<0):[...new Set([...s.sel,...ids])]}));});
+const steps=['1 · Chọn bài','2 · Chế độ học','3 · Số từ mỗi lượt'].map((l,i)=>chip(l,['pick','mode','setup'][i]===s.sub,()=>this.S({sub:['pick','mode','setup'][i]})));
+const bo=['Tất cả','Chưa học','Đang học','Gắn cờ'];
+// flashcards
+const c=DECK[Math.min(s.ci,N-1)],en=s.set.front==='Tiếng Anh';
+const fa=en?{lab:'Từ vựng',big:c[0],sm:c[1]+' '+c[2]}:{lab:'Nghĩa',big:c[3],sm:''},fb2=en?{lab:'Nghĩa',big:c[3],sm:c[4]}:{lab:'Từ vựng',big:c[0],sm:c[1]+' '+c[2]+' · '+c[4]};
+const rv=Object.values(s.rate),avg=rv.length?(rv.reduce((a,b)=>a+b,0)/rv.length).toFixed(1):'0';
+const rates=[['Quên'],['Khó'],['Tạm'],['Tốt'],['Thuộc']].map(([l],i)=>({n:i+1,l,dis:!s.flip,style:s.flip?'':'opacity:.4',pick:()=>{const nr={...s.rate,[s.ci]:i+1},u={rate:nr,flip:false,ci:s.ci+1};if(s.ci>=N-1&&s.from==='path'){const v=Object.values(nr),a=v.reduce((x,y)=>x+y,0)/v.length;u.stageDone=Math.max(s.stageDone,s.stage);u.stars={...s.stars,[s.stage]:a>=4?3:a>=3?2:1};}this.S(u);}}));
+const starSum=Object.values(s.stars).reduce((a,b)=>a+b,0);
+const stages=Array.from({length:Math.min(nStages,6)},(_,i)=>{const n=i+1,done=n<=s.stageDone,cur=n===s.stageDone+1;return {n,lock:!done&&!cur,stat:done?'★'.repeat(s.stars[n]||1)+'☆'.repeat(3-(s.stars[n]||1))+' '+(s.stars[n]||1)+'/3 sao':'☆☆☆ 0/3 sao',words:[0,1,2].map(k=>DECK[(i*2+k)%N][0]).join(', ')+'…',style:done?'background:var(--sel)':cur?'border-color:var(--acc)':'opacity:.6',fc:()=>this.S({sub:'cards',ci:0,flip:false,rate:{},from:'path',stage:n}),pr:()=>this.S({tab:1,ps:'qz',qi:0,pick:-1,score:0,kind:'qz'})};});
+// quiz
+const q=QZ[s.qi],ans=s.pick>=0;
+const opts=q.opts.map((t,j)=>({n:j+1,t,style:!ans?'':j===q.a?DONE:j===s.pick?'background:#fde0e0;border-color:var(--bad);':'opacity:.7',pick:()=>{if(s.pick>=0)return;this.S({pick:j,score:s.score+(j===q.a?1:0)});}}));
+const startQ=k=>this.S({ps:k,qi:0,pick:-1,score:0,mSel:-1,mDone:[],mWrong:0,mMsg:'',kind:k});
+// SR
+const srAll=s.sr.map((r,i)=>({...r,i,status:srSt(r)}));
+const srRows=srAll.filter(r=>(s.srF==='Tất cả'||r.status===s.srF)&&(!s.srQ||r.lesson.toLowerCase().indexOf(s.srQ.toLowerCase())>=0)).map(r=>({...r,dueF:fm(pd(r.due)),stStyle:BADGE[r.status],btns:['Quên nhiều','Nhớ chưa chắc','Nhớ tốt','Rất dễ'].map(l=>({l,go:()=>{let n={...r,last:l,extra:false};delete n.status;delete n.i;let msg;
+if(l==='Quên nhiều'){n.extra=true;n.due=iso(add(TODAY,1));msg='Đã lưu. Ôn bổ sung sau 1 ngày: '+fm(pd(n.due))+'.';}
+else if(r.cycle>=10){const d=Math.min(450,Math.round(30*({'Nhớ chưa chắc':.5,'Nhớ tốt':2,'Rất dễ':3})[l]));n.due=iso(add(TODAY,d));msg='Đã lưu. Ôn duy trì sau '+d+' ngày: '+fm(pd(n.due))+'.';}
+else{n.cycle=r.cycle+1;const d=Math.max(1,Math.round(INT[n.cycle-1]*FAC[r.df]*MUL[l]));n.due=iso(add(TODAY,d));msg='Đã lưu. Sang chu kỳ '+n.cycle+'/10, ôn sau '+d+' ngày: '+fm(pd(n.due))+'.';}
+this.S({sr:s.sr.map((x,j)=>j===r.i?n:x),msg});}}))}));
+const dueN=srAll.filter(r=>r.status==='Đến hạn'||r.status==='Quá hạn').length;
+// vocab manage
+const fl=s.fd==='Tất cả'?s.files:s.files.filter(f=>f.folder===s.fd),ai=s.files[s.aiIdx]||s.files[0];
+const fm2=s.form,p=plan(fm2.date,+fm2.words,fm2.df);
+const aiWords=typeof ai.words==='number'?ai.words:30,aiN=Math.ceil(aiWords/20),base=ai.name.replace(/\.[^.]+$/,'');
+const wv=[0,0,0,0,0,16,0];
+const tabsD=[['Học thẻ','Học thẻ'],['Luyện tập','Luyện tập'],['Spaced Repetition','Ôn tập'],['Từ vựng','Từ vựng'],['Thống kê','Thống kê'],['Cài đặt','Cài đặt']];
+return {root:tv()+'display:flex;flex-direction:column;overflow:hidden;',colCls:view==='sr'?'col w':'col',out:s.out,inn:!s.out,nick:me().nick,avatar:ST().avatar||'🐰',avatarIsImage:String(ST().avatar||'').startsWith('data:image/'),todayF:fm(TODAY),email:me().email,menu:s.menu,
+toggleMenu:()=>this.S({menu:!s.menu}),logout:()=>this.S({out:true,menu:false}),login:()=>this.S({out:false}),
+tabs:tabsD.map(([f,sh],i)=>({full:f,short:sh,badge:i===2&&dueN?dueN:0,style:'border-color:'+(s.tab===i?'var(--acc)':'transparent'),go:()=>this.S({tab:i,menu:false})})),
+show,steps,weekBtns,q:s.q,setQ:e=>this.S({q:e.target.value}),cats:CATS.map(x=>chip(x,s.cat===x,()=>this.S({cat:x}))),count:L.length,items,selName,selWords,
+toMode:()=>this.S({sub:'mode'}),toPick:()=>this.S({sub:'pick'}),toSetup:()=>this.S({sub:'setup'}),toPath:()=>this.S({sub:'path',stageDone:0,stars:{}}),
+boChips:bo.map(x=>chip(x,s.set.bo===x,()=>this.S({set:{...s.set,bo:x}}))),frontChips:['Tiếng Anh','Tiếng Việt'].map(x=>chip(x,s.set.front===x,()=>this.S({set:{...s.set,front:x}}))),
+set:s.set,togShuf:()=>this.S({set:{...s.set,shuf:!s.set.shuf}}),togRead:()=>this.S({set:{...s.set,read:!s.set.read}}),
+startCards:()=>this.S({sub:'cards',ci:0,flip:false,rate:{},from:'mode'}),
+size:s.size,sizeChips:[5,10,15,20,30].map(x=>chip(x+' từ',s.size===x,()=>this.S({size:x}))),setSize:e=>this.S({size:+e.target.value.replace(/\D/g,'')||1}),
+ordChips:['Theo thứ tự gốc','Trộn ngẫu nhiên'].map(x=>chip(x,s.ord===x,()=>this.S({ord:x}))),nStages,stageDone:s.stageDone,starSum,maxStars:nStages*3,stages,
+closeCards:()=>this.S({sub:s.from==='path'?'path':'mode',ci:0,flip:false}),pbar:'height:100%;background:var(--acc);width:'+Math.round(Math.min(s.ci,N)/N*100)+'%',progress:Math.min(s.ci+1,N)+'/'+N,
+fdone:s.ci>=N,fshow:s.ci<N,avg,mastN:Object.values(s.mast).filter(Boolean).length,flip:()=>this.S({flip:!s.flip}),face:s.flip?fb2:fa,faceStyle:s.flip?'background:var(--soft)':'',rates,
+prev:()=>this.S({ci:Math.max(0,s.ci-1),flip:false}),next:()=>this.S({ci:Math.min(N-1,s.ci+1),flip:false}),mastStyle:on(s.mast[s.ci]),mast:()=>this.S({mast:{...s.mast,[s.ci]:!s.mast[s.ci]}}),
+lessonOpts:['Tất cả các bài',...L.map(l=>l.name)],modes:MODES.map((m,i)=>({label:m,style:s.mode===i?'background:var(--acc);color:#fff;border-color:var(--acc)':'',pick:()=>this.S({mode:i})})),
+startPractice:()=>startQ(s.mode===3?'mt':'qz'),closeP:()=>this.S({ps:'pset'}),again:()=>startQ(s.kind),
+qq:q,blank:ans?q.opts[q.a]:'________',blankStyle:ans?'font-weight:700;color:'+(s.pick===q.a?'var(--good)':'var(--acc)')+';border-bottom:2px solid currentColor':'border-bottom:2px solid var(--acc)',opts,answered:ans,
+fb:s.pick===q.a?'Chính xác!':'Chưa đúng, đáp án: '+q.opts[q.a],fbStyle:'font:700 17px Quicksand,sans-serif;text-align:center;color:'+(s.pick===q.a?'var(--good)':'var(--bad)'),others:q.oth,
+nextQ:()=>s.qi>=QZ.length-1?this.S({ps:'pdone',kind:'qz'}):this.S({qi:s.qi+1,pick:-1}),qbar:'height:100%;background:var(--acc);width:'+Math.round((s.qi+(ans?1:0))/QZ.length*100)+'%',qprog:(s.qi+1)+'/'+QZ.length,
+mL:ML.map((t,j)=>({t,style:s.mDone.indexOf(j)>=0?DONE:s.mSel===j?'border-color:var(--acc);background:var(--sel);':'',pick:()=>{if(s.mDone.indexOf(j)<0)this.S({mSel:j,mMsg:''});}})),
+mR:MO.map(k=>({t:MR[k],style:s.mDone.indexOf(k)>=0?DONE:'',pick:()=>{if(s.mSel<0||s.mDone.indexOf(k)>=0)return;if(k===s.mSel){const d=[...s.mDone,k];this.S({mDone:d,mSel:-1,mMsg:d.length===5?'Xong rồi, nhưng có nối nhầm '+s.mWrong+' lần.':'Đúng rồi!'});}else this.S({mWrong:s.mWrong+1,mSel:-1,mMsg:'Chưa khớp, thử lại.'});}})),
+mMsg:s.mMsg,mAll:s.mDone.length===5,nextM:()=>this.S({ps:'pdone',kind:'mt'}),mbar:'height:100%;background:var(--acc);width:'+s.mDone.length*20+'%',mprog:s.mDone.length+'/5',
+doneText:s.kind==='qz'?'Đúng '+s.score+'/'+QZ.length+' câu.':'Nối đúng 5/5 cặp, nối nhầm '+s.mWrong+' lần.',
+srChips:['Tất cả','Đến hạn','Quá hạn','Chưa đến hạn','Có ôn bổ sung'].map(x=>chip(x,s.srF===x,()=>this.S({srF:x}))),srQ:s.srQ,setSrQ:e=>this.S({srQ:e.target.value}),srRows,msg:s.msg,
+folderChips:['Tất cả',...s.folders].map(x=>chip(x+' ('+(x==='Tất cả'?s.files.length:s.files.filter(f=>f.folder===x).length)+')',s.fd===x,()=>this.S({fd:x}))),folderName:s.fd,newFolder:s.newFolder,setNF:e=>this.S({newFolder:e.target.value}),
+addFolder:()=>{const n=s.newFolder.trim();if(!n||s.folders.indexOf(n)>=0||n==='Tất cả'){this.S({msg:'Tên thư mục trống hoặc đã có.'});return;}this.S({folders:[...s.folders,n],fd:n,newFolder:'',msg:'Đã tạo thư mục "'+n+'".'});},
+upload:e=>{const f=e.target.files&&e.target.files[0];if(!f)return;const to=s.fd==='Tất cả'?'Chưa phân loại':s.fd;this.S({files:[...s.files,{name:f.name,words:'chưa đếm',folder:to}],folders:s.folders.indexOf(to)>=0?s.folders:[...s.folders,to],msg:'Đã thêm file "'+f.name+'" vào thư mục '+to+'.'});},
+files:fl.map(f=>{const i=s.files.indexOf(f);return {name:f.name,meta:f.folder+' · '+(typeof f.words==='number'?f.words+' từ':'chưa đếm từ'),aiStyle:on(s.aiIdx===i),pickAi:()=>this.S({aiIdx:i,aiRes:null}),learn:()=>this.S({tab:0,sub:'cards',ci:0,flip:false,rate:{},from:'mode'})};}),
+aiName:ai.name,prompt:s.prompt,setPrompt:e=>this.S({prompt:e.target.value}),runAi:()=>this.S({aiRes:true}),aiRes:!!s.aiRes,aiCount:aiN,aiList:Array.from({length:aiN},(_,i)=>({name:base+' – Nhóm '+(i+1),words:Math.floor(aiWords/aiN)+(i<aiWords%aiN?1:0)})),
+createLessons:()=>{const nl=Array.from({length:aiN},(_,i)=>({id:Date.now()+i,wk:'N',name:base+' – Nhóm '+(i+1),date:TI,words:Math.floor(aiWords/aiN)+(i<aiWords%aiN?1:0),cat:'Cá nhân hóa'}));this.S({lessons:[...L,...nl],aiRes:null,msg:'Đã tạo '+aiN+' bài học mới trong Học thẻ (mục Bài mới thêm).'});},
+form:fm2,setName:e=>this.S({form:{...fm2,name:e.target.value}}),setDate:e=>this.S({form:{...fm2,date:e.target.value}}),setWords:e=>this.S({form:{...fm2,words:e.target.value.replace(/\D/g,'')}}),
+dfChips:DF.map(x=>chip(x,fm2.df===x,()=>this.S({form:{...fm2,df:x}}))),hasPlan:!!p,np:p&&p.np,sizes:p&&p.sizes,gaps:p&&p.gaps,first:p&&p.first,
+saveLesson:()=>{if(!fm2.name.trim()||!+fm2.words){this.S({msg:'Cần nhập tên bài và số từ lớn hơn 0.'});return;}this.S({lessons:[...L,{id:Date.now(),wk:'N',name:fm2.name.trim(),date:fm2.date,words:+fm2.words,cat:'Cá nhân hóa'}],form:{...fm2,name:'',words:''},msg:'Đã lưu "'+fm2.name.trim()+'": '+p.np+' phần, ôn lần 1 vào '+p.first+'.'});},
+dist:[9,6,4,3,1].map((v,i)=>({l:(i+1)+'★ '+v,bar:'height:'+Math.max(2,Math.round(v/9*90))+'px;background:var(--acc);margin-bottom:3px;border-radius:3px 3px 0 0'})),
+ahead:Array.from({length:7},(_,k)=>{const d=RD(k),n=s.sr.filter(r=>r.due===d).reduce((a,r)=>a+r.words,0);return {l:(k?fm(add(NOW0,k)).slice(0,5):'Nay')+' · '+n,bar:'height:'+Math.max(2,Math.round(n/30*90))+'px;background:var(--acc);margin-bottom:3px;border-radius:3px 3px 0 0'};}),
+wrongW:[{w:'abstain from',m:'kiêng, tránh làm gì',n:2},{w:'stakeholder',m:'bên liên quan',n:2},{w:'displace',m:'thay thế; chiếm chỗ',n:1}],
+kpis:[{v:1,l:'Chuỗi ngày'},{v:'7/20',l:'Hôm nay'},{v:23,l:'Từ đã học'},{v:0,l:'Từ đã vững'}],heat:Array.from({length:30},(_,i)=>({n:i+1,style:i===29?'background:#9fd0b8':''})),
+week:['T2','T3','T4','T5','T6','T7','CN'].map((l,i)=>({l,bar:'height:'+Math.max(2,Math.round(wv[i]/16*90))+'px;background:var(--acc);margin-bottom:3px;border-radius:3px 3px 0 0'})),
+fs:s.fs,setFs:e=>this.S({fs:+e.target.value}),fsMinus:()=>this.S({fs:Math.max(80,s.fs-5)}),fsPlus:()=>this.S({fs:Math.min(130,s.fs+5)}),fsReset:()=>this.S({fs:100}),
+
+modeChips:[['light','Sáng'],['dark','Tối'],['auto','Tự động']].map(([k,l])=>chip(l,MODE()===k,()=>{saveMode(k);this.S({_t:Date.now()});})),
+opts:[['swipe','Điện thoại: vuốt thẻ trái/phải để chuyển thẻ'],['quiet','Chế độ yên tĩnh (tắt âm báo và giọng đọc)']].map(([k,l])=>({label:l,on:s.opt[k],tog:()=>this.S({opt:{...s.opt,[k]:!s.opt[k]}})})),closeSettings:()=>this.S({tab:0})};}
+}
+
+</script>
+</body>
+</html>

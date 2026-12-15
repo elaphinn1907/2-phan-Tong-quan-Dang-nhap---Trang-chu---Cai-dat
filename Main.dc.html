@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TKB · phunnn</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&amp;family=Mali:wght@400;600&amp;family=Nunito:wght@400;600;700&amp;family=Pacifico&amp;family=Quicksand:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+html,body{height:100%;margin:0}
+x-dc{display:block;height:100%}
+*{box-sizing:border-box}
+body{font-family:'Nunito',system-ui,sans-serif;font-size:15px}
+button,input,select,textarea{font-family:inherit;color:inherit}
+button{cursor:pointer}
+.card{background:var(--card);border:1.5px solid var(--bd);border-radius:var(--r);box-shadow:0 2px 0 var(--bd)}
+.btn{min-height:46px;padding:0 20px;border:0;border-radius:var(--r);background:var(--acc);color:#fff;font:700 15px 'Quicksand',sans-serif;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.btn:disabled{opacity:.45;cursor:default}
+.ghost,.chip{min-height:44px;padding:0 16px;border:1.5px solid var(--bd);border-radius:var(--r);background:var(--card);color:var(--acc2);font:700 14px 'Quicksand',sans-serif}
+.fld{width:100%;min-height:46px;border:1.5px solid var(--bd);border-radius:8px;background:var(--card);padding:0 12px;font-size:15px}
+.lb{font:700 12px 'Quicksand',sans-serif;letter-spacing:.05em;color:var(--acc2);margin-bottom:6px;text-transform:uppercase}
+.h1{font:700 34px 'Baloo 2',cursive;margin:0;line-height:1.2}
+.sub{font-size:14px;opacity:.85;margin:0;line-height:1.6}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.msg{font-size:14px;line-height:1.6;background:var(--soft);border:1.5px dashed var(--bd);border-radius:var(--r);padding:10px 12px}
+.logo{width:40px;height:40px;border-radius:8px;background:var(--acc);color:#fff;display:inline-flex;align-items:center;justify-content:center;font:700 22px 'Baloo 2'}
+@media(max-width:640px){.h1{font-size:28px}}
+.pad{padding:20px;display:flex;flex-direction:column;gap:12px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.tbl{background:var(--card);border:1.5px solid var(--bd);border-radius:var(--r);overflow:hidden}
+.g{display:grid;grid-template-columns:128px minmax(160px,1fr) 120px 76px 76px 76px 80px repeat(7,50px);align-items:stretch}
+.g>div{padding:4px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:15px;border-bottom:1px dotted var(--bd);min-width:0}
+.g input,.g select,.g textarea{width:100%;min-height:40px;border:0;background:transparent;font:inherit;text-align:center;padding:0 4px}
+.g textarea{resize:none;padding:8px 6px;text-align:left;line-height:1.35;font-family:'Mali',cursive}
+.g input:focus,.g select:focus,.g textarea:focus{outline:2px solid var(--acc);border-radius:6px;background:var(--card)}
+.hd{background:var(--head);color:var(--acc2);font:700 16px 'Quicksand',sans-serif}
+.sh{background:var(--soft);color:var(--acc2);font:700 17px 'Baloo 2',cursive;padding:7px 16px;letter-spacing:.04em}
+.dl,.m{display:none}
+@media(max-width:640px){
+.pad{padding:12px}
+.tbl{border:0;background:transparent;overflow:visible}
+.g{grid-template-columns:repeat(7,1fr);background:var(--card);border:1.5px solid var(--bd);border-radius:var(--r);margin-bottom:10px;overflow:hidden}
+.hd{display:none}
+.sh{border-radius:var(--r);margin-bottom:8px}
+.c-sub{grid-column:span 4}.c-rem{grid-column:span 3}
+.c-work,.c-note{grid-column:1/-1;justify-content:flex-start}
+.c-s,.c-e{grid-column:span 2}.c-dur{grid-column:span 3}
+.c-s,.c-e,.c-dur,.c-rem,.c-day{flex-direction:column;gap:2px}
+.dl,.m{display:block;font-size:11px;font-weight:700;color:var(--acc2)}
+}
+.tb{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 20px;background:var(--head);position:relative}
+.back{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:8px;background:var(--card);color:var(--acc2);border:1.5px solid var(--bd);font:700 14px 'Quicksand',sans-serif;text-decoration:none}
+.tt{font:700 20px 'Baloo 2',cursive;color:var(--acc2)}
+.acct{width:44px;height:44px;border-radius:8px;border:1.5px solid var(--bd);background:var(--card);color:var(--acc2);display:inline-flex;align-items:center;justify-content:center}
+.menu{position:absolute;right:20px;top:58px;z-index:5;padding:12px;display:flex;flex-direction:column;gap:8px;min-width:210px}
+@media(max-width:640px){.tb{padding:8px 12px}.menu{right:12px}}
+</style>
+</helmet>
+<div style="{{root}}"><div class="tb"><a class="back" href="Home.dc.html">‹ Trang chủ</a><span class="tt">TKB</span><div class="row" style="flex-wrap:nowrap;gap:8px"><a class="acct" href="Setup.dc.html" aria-label="Thiết lập"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg></a><button class="acct" onClick="{{toggleMenu}}" aria-label="Tài khoản"><sc-if hint-placeholder-val="{{ false }}" value="{{avatarIsImage}}"><img src="{{avatar}}" alt="Avatar" style="width:30px;height:30px;border-radius:50%;object-fit:cover"></sc-if><sc-if hint-placeholder-val="{{ false }}" value="{{!avatarIsImage}}">{{avatar}}</sc-if></button></div><sc-if hint-placeholder-val="{{ false }}" value="{{menu}}"><div class="card menu"><div class="sub"><b>{{nick}}</b></div><div class="sub">{{email}}</div><button class="btn" onClick="{{logout}}">Đăng xuất</button></div></sc-if></div><div class="pad">
+<div class="bar">
+<div class="row" style="gap:12px">
+<span style="background:var(--head);border-radius:var(--r);padding:8px 20px;font:400 21px 'Pacifico',cursive;color:var(--acc2)">Timeline</span>
+<label class="row" style="font-size:15px">Bắt đầu<input type="date" class="fld" style="width:auto;min-height:44px" value="{{start}}" onChange="{{pickStart}}" aria-label="Ngày bắt đầu tuần"></label>
+<span style="font-size:16px">→ {{end}}</span>
+</div>
+<div class="row"><button class="btn" onClick="{{sync}}">Sync Calendar</button><button class="ghost" onClick="{{clear}}">Xóa</button></div>
+</div>
+<div class="row"><span class="lb" style="margin:0">Tuần bắt đầu</span><sc-for hint-placeholder-count="3" list="{{weeks}}" as="w"><button class="chip" style="{{w.style}}" onClick="{{w.pick}}">{{w.label}}</button></sc-for>
+<span style="width:12px"></span><sc-for hint-placeholder-count="3" list="{{tabs}}" as="t"><button class="chip" style="{{t.style}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for></div>
+<div style="font-size:14px">Đã chọn: {{yes}} · Đã đồng bộ: {{done}}</div>
+<sc-if hint-placeholder-val="{{ false }}" value="{{msg}}"><div class="msg">{{msg}}</div></sc-if>
+<div class="tbl">
+<div class="g hd"><div>Môn học</div><div>Việc cần làm</div><div>Ghi chú</div><div>Bắt đầu</div><div>Kết thúc</div><div>Thời lượng</div><div style="line-height:1.2">Báo trước (phút)</div>
+<sc-for hint-placeholder-count="3" list="{{days}}" as="d"><div style="flex-direction:column;gap:2px;line-height:1.2"><span>{{d.n}}</span><span style="font-size:11px;font-weight:400">{{d.d}}</span></div></sc-for></div>
+<sc-for hint-placeholder-count="3" list="{{items}}" as="it">
+<sc-if hint-placeholder-val="{{ false }}" value="{{it.head}}"><div class="sh">{{it.label}}</div></sc-if>
+<sc-if hint-placeholder-val="{{ false }}" value="{{it.row}}"><div class="g">
+<div class="c-sub" style="background:{{it.col}}"><select value="{{it.sub}}" onChange="{{it.setSub}}" aria-label="Môn học" style="font-weight:700;color:#4A3340"><sc-for hint-placeholder-count="3" list="{{subjects}}" as="o"><option value="{{o}}">{{o}}</option></sc-for></select></div>
+<div class="c-work"><textarea rows="2" onChange="{{it.setWork}}" aria-label="Việc cần làm" placeholder="Ghi việc…">{{it.work}}</textarea></div>
+<div class="c-note"><input type="text" value="{{it.note}}" onChange="{{it.setNote}}" aria-label="Ghi chú" placeholder="Ghi chú"></div>
+<div class="c-s"><span class="m">Bắt đầu</span><input type="text" value="{{it.s}}" onChange="{{it.setS}}" placeholder="--:--" aria-label="Bắt đầu"></div>
+<div class="c-e"><span class="m">Kết thúc</span><input type="text" value="{{it.e}}" onChange="{{it.setE}}" placeholder="--:--" aria-label="Kết thúc"></div>
+<div class="c-dur"><span class="m">Thời lượng</span>{{it.dur}}</div>
+<div class="c-rem"><span class="m">Báo trước (phút)</span><input type="text" value="{{it.rem}}" onChange="{{it.setRem}}" aria-label="Báo trước"></div>
+<sc-for hint-placeholder-count="3" list="{{it.cells}}" as="c"><div class="c-day"><span class="dl">{{c.dn}}</span><button onClick="{{c.tap}}" aria-label="{{c.label}}" style="{{c.style}}">{{c.mark}}</button></div></sc-for>
+</div></sc-if>
+</sc-for>
+</div>
+<div class="sub">Mỗi buổi có 4 dòng, dòng cuối để ghi thêm. Chạm ô ngày: lần 1 chọn, lần 2 đồng bộ, lần 3 bỏ chọn. Chọn ngày bắt đầu khác thì bảng tự lùi về Thứ 2 hoặc Chủ nhật theo mục "Tuần bắt đầu".</div>
+</div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1000}}'>
+const SKEY='tt-store';
+const ST=()=>{try{return JSON.parse(localStorage.getItem(SKEY)||'{}')||{};}catch(e){return {};}};
+const SETK=(k,v)=>{try{const o=ST();o[k]=v;localStorage.setItem(SKEY,JSON.stringify(o));}catch(e){}};
+const nkAcc=()=>ST().nk||{vn:['Acc chính','Acc phụ'],cn:['Acc chính','Acc phụ']};
+const me=()=>ST().me||{nick:'miuu',email:'hoc.sinh@gmail.com'};
+const hook=c=>{try{window.addEventListener('storage',e=>{if(e.key===SKEY)c.setState({_t:Date.now()});});}catch(x){}return 1;};
+const MODE=()=>ST().mode||'light';
+const saveMode=m=>SETK('mode',m);
+const isDark=()=>{const m=MODE();if(m==='dark')return true;if(m==='auto'){const h=new Date().getHours();return h>=19&&h<24;}return false;};
+const PL={bg:'#FFF9FB',soft:'#FFDEE7',head:'#FADADD',bd:'#FFE0D7',acc:'#FFBFB8',acc2:'#85536A',ink:'#493943',sel:'#E6E5FF',p3:'#CFEDFF',p4:'#D7F0D5',p5:'#FBE4C8',card:'#FFFFFF',good:'#39734D',bad:'#B34B60',btnText:'#493943'};
+const PD={bg:'#29252C',soft:'#35303A',head:'#403743',bd:'#574A59',acc:'#D69AB2',acc2:'#E8C6D5',ink:'#F4EDF2',sel:'#3A3544',p3:'#333B49',p4:'#303E37',p5:'#494035',card:'#312C34',good:'#9BD4AC',bad:'#F1A0B0',btnText:'#29252C'};
+const PALETTE=['#FFDEE7', '#FFE0D7', '#FADADD', '#FFE1CF', '#FBE4C8', '#D7F0D5', '#C7F0FB', '#C6F2F3', '#CFEDFF', '#D8EAFF', '#E6E5FF', '#EFE1FF', '#F8DEF9', '#FFBFB8', '#EDDACA'];
+const tv=()=>{const d=isDark(),P=d?PD:PL;return Object.keys(P).map(k=>'--'+k+':'+P[k]).join(';')+';--r:8px;color-scheme:'+(d?'dark':'light')+';background:var(--bg);color:var(--ink);height:100%;overflow-y:auto;';};
+const on=c=>c?'background:var(--acc);color:#fff;border-color:var(--acc);':'';
+const pd=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d);};
+const add=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const fm=d=>String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0')+'/'+d.getFullYear();
+const NOW0=(()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate());})();
+const TD=iso(NOW0);
+const RD=n=>iso(add(NOW0,n));
+const KCMAX=1000000;
+const NM=['CN','Th 2','Th 3','Th 4','Th 5','Th 6','Th 7'];
+const DEF_CATS=[['Khác','#FFDEE7'],['Gia đình','#FFE0D7'],['Sinh nhật','#FADADD'],['Trường','#FFE1CF'],['Toán','#FBE4C8'],['Văn','#D7F0D5'],['Vật Lý','#C7F0FB'],['Tiếng Anh','#C6F2F3'],['Ielts','#CFEDFF'],['Công nghệ','#D8EAFF'],['Sử','#E6E5FF'],['KTPL','#EFE1FF'],['GDQP','#F8DEF9'],['Tin học','#FFBFB8'],['Deadline','#EDDACA']];const COL=Object.fromEntries((ST().categories||DEF_CATS.map(([name,hex],id)=>({name,hex,id}))).map(x=>[x.name,x.hex]));
+const E=(sub,work,note,s,e,rem)=>({sub,work,note,s,e,rem});
+const INIT=[E('Trường','Học trên trường','','07:00','11:05',35),E('Trường','Học trên trường','','07:00','11:10',12),E('','','sáng','','',7),E('','','','','',''),
+E('GDQP','Giáo dục quốc phòng','','13:45','14:30',37),E('Văn','Chép phạt 5 lần × 3 dòng','','14:30','15:15',5),E('Thể dục','Tiết thể dục','','15:15','16:45',7),E('','','','','',''),
+E('Công nghệ','Học bài 7, tổng ôn bài 3 → 7','','19:00','20:00',3),E('Vật Lý','(Onluyen) Định luật Boyle nâng cao','','20:10','21:10',20),E('Vật Lý','Xem lại lỗi sai quan trọng, công thức','','21:20','22:20',8),E('','','','','','')];
+const SES=['sáng','chiều','tối'],NAMES=['BUỔI SÁNG','BUỔI CHIỀU','BUỔI TỐI'];
+const mins=t=>{const m=/^(\d{1,2}):(\d{2})$/.exec(String(t).trim());return m?+m[1]*60+ +m[2]:null;};
+class Component extends DCLogic{
+_h=hook(this);
+state={menu:false,start:'2026-12-28',week:null,tab:'all',msg:'',slots:INIT,marks:{'0-0':2,'1-1':2,'1-2':1,'4-1':1,'8-1':1,'9-1':1,'5-3':2}};
+setF(i,p){this.setState({slots:this.state.slots.map((x,j)=>j===i?{...x,...p}:x)});}
+renderVals(){const s=this.state,wk=ST().weekStart||s.week||'T2',want=wk==='CN'?0:1;
+const b0=pd(s.start),st=add(b0,-((b0.getDay()-want+7)%7));
+const DAYS=[0,1,2,3,4,5,6].map(i=>{const d=add(st,i);return [NM[d.getDay()],fm(d)];});
+const items=[];
+SES.forEach((x,si)=>{if(s.tab!=='all'&&s.tab!==x)return;items.push({head:true,row:false,label:NAMES[si]});
+s.slots.slice(si*4,si*4+4).forEach((r,k)=>{const i=si*4+k,a=mins(r.s),b=mins(r.e),d=a!==null&&b!==null&&b>a?b-a:null;
+items.push({...r,head:false,row:true,col:COL[r.sub]||'#eee',dur:d===null?'':Math.floor(d/60)+':'+String(d%60).padStart(2,'0'),
+setSub:e=>this.setF(i,{sub:e.target.value}),setWork:e=>this.setF(i,{work:e.target.value}),setNote:e=>this.setF(i,{note:e.target.value}),setS:e=>this.setF(i,{s:e.target.value}),setE:e=>this.setF(i,{e:e.target.value}),setRem:e=>this.setF(i,{rem:e.target.value}),
+cells:DAYS.map((dd,j)=>{const key=i+'-'+j,m=s.marks[key]||0;
+const sty=['background:var(--card);border:1.5px dashed var(--bd);color:var(--bd)','background:var(--card);border:2px solid var(--acc2);color:#fff','background:var(--acc2);border:2px solid var(--acc2);color:#fff'][m];
+return {dn:dd[0],mark:m===2?'✓':'',label:(r.sub||'Dòng trống')+' '+dd[0]+': '+['chưa chọn','đã chọn','đã đồng bộ'][m],style:'width:34px;height:34px;border-radius:6px;font-size:16px;padding:0;'+sty,tap:()=>this.setState({marks:{...s.marks,[key]:(m+1)%3}})};})});});});
+const v=Object.values(s.marks);
+return {root:tv(),nick:me().nick,email:me().email,avatar:ST().avatar||'🐰',avatarIsImage:String(ST().avatar||'').startsWith('data:image/'),menu:s.menu,toggleMenu:()=>this.setState({menu:!s.menu}),logout:()=>{SETK('session',false);window.location.href='Account.dc.html';},items,subjects:Object.keys(COL),start:iso(st),end:fm(add(st,6)),days:DAYS.map(d=>({n:d[0],d:d[1].slice(0,5)})),msg:s.msg,yes:v.filter(x=>x===1).length,done:v.filter(x=>x===2).length,
+weeks:[['T2','Thứ 2'],['CN','Chủ nhật']].map(([k,l])=>({label:l,style:on(wk===k),pick:()=>{SETK('weekStart',k);this.setState({week:k,msg:'Tuần bắt đầu từ '+l+': ô Timeline tự về '+l+' đầu tuần.'});}})),
+tabs:[['all','Tất cả'],['sáng','Sáng'],['chiều','Chiều'],['tối','Tối']].map(([k,l])=>({label:l,style:on(s.tab===k),pick:()=>this.setState({tab:k})})),
+pickStart:e=>{const val=e.target.value;if(!val)return;const d=pd(val),df=(d.getDay()-want+7)%7,n=add(d,-df);
+this.setState({start:iso(n),marks:{},msg:(df?'Đã chuyển về '+(want?'Thứ 2':'Chủ nhật')+' đầu tuần. ':'')+'Tuần mới: '+fm(n)+' đến '+fm(add(n,6))+' (7 ngày).'});},
+sync:()=>{const m={...s.marks};let n=0;Object.keys(m).forEach(k=>{if(m[k]===1){m[k]=2;n++}});this.setState({marks:m,msg:'Đã đồng bộ '+n+' sự kiện lên Google Calendar.'});},
+clear:()=>this.setState({marks:{},msg:'Đã xóa các sự kiện khỏi Google Calendar.'})};}
+}
+</script>
+</body>
+</html>
